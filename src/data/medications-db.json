@@ -193,7 +193,14 @@
         "Empaflo",
         "Glempa",
         "Emprelia",
-        "Emp"
+        "Emp",
+        "Floemp",
+        "Ardic",
+        "Embard",
+        "Emfloz",
+        "Empatiq",
+        "Ampoldo",
+        "Diaxemp"
       ],
       "category": "Antidiabético",
       "rxcui": "1545653"
@@ -217,7 +224,12 @@
         "Glif",
         "Daplys",
         "Dapflow",
-        "Dapazorg"
+        "Dapazorg",
+        "Sorev",
+        "Dapye",
+        "Iflo",
+        "Dyarim",
+        "Vasoglif"
       ],
       "category": "Antidiabético",
       "rxcui": "1488564"
@@ -255,7 +267,8 @@
         "Linadib",
         "Linagliptina",
         "Trayenta",
-        "Glink"
+        "Glink",
+        "Gliptag"
       ],
       "category": "Antidiabético",
       "rxcui": "1100699"
@@ -283,7 +296,11 @@
         "Lirux",
         "Olire",
         "Saxenda",
-        "Liraclick"
+        "Liraclick",
+        "Aribet",
+        "Lyrza",
+        "Liraglutida",
+        "Wylovol"
       ],
       "category": "Antidiabético",
       "rxcui": "475968"
@@ -296,7 +313,18 @@
         "Wegovy",
         "Ozivy",
         "Extensior",
-        "Poviztra"
+        "Poviztra",
+        "Owozy",
+        "Sevema",
+        "Semaglutida",
+        "Semaclique",
+        "Embeltah",
+        "Yluméc",
+        "Seemasun",
+        "Orsema",
+        "Loryvia",
+        "Semavy",
+        "Zempneo"
       ],
       "category": "Antidiabético",
       "rxcui": "1991302"
@@ -418,7 +446,16 @@
       "genericName": "Telmisartana",
       "brands": [
         "Micardis",
-        "Pritor"
+        "Pritor",
+        "Misacor",
+        "Telmisart",
+        "Telmisartana",
+        "Telmigran",
+        "Bramicar",
+        "Telbax",
+        "Misacardio",
+        "Zaidan",
+        "Pressige"
       ],
       "category": "Anti-hipertensivo",
       "rxcui": "73494"
@@ -1339,7 +1376,8 @@
         "Lafesc-Hidroclorotiazida",
         "Di-Hidroclorotiazida",
         "Univali-Lapam Hidroclorotiazida",
-        "Fluxopress"
+        "Fluxopress",
+        "Cloragio"
       ],
       "category": "Diurético",
       "rxcui": "5487"
@@ -1542,7 +1580,10 @@
         "Peptrat",
         "Gasec Gastrocaps",
         "Mepraz",
-        "LOSEC MUPS"
+        "LOSEC MUPS",
+        "Neprazol Gastro",
+        "Omepramed Gastro",
+        "Megazol"
       ],
       "category": "Gastroprotetor",
       "rxcui": "7646"
@@ -2720,7 +2761,8 @@
         "Zaplam",
         "Azenpi",
         "Usempax",
-        "Zuclon"
+        "Zuclon",
+        "Cloragio"
       ],
       "category": "Benzodiazepínico",
       "rxcui": "2598"
@@ -2873,7 +2915,8 @@
         "Algyseda",
         "Ibuglobo",
         "Ibufenox",
-        "Analiv"
+        "Analiv",
+        "Aliz"
       ],
       "category": "Anti-inflamatório (AINE)",
       "rxcui": "5640"
@@ -3149,7 +3192,8 @@
         "Coxeto",
         "Arcoxia",
         "Etcob",
-        "Terocoxi"
+        "Terocoxi",
+        "Hecok"
       ],
       "category": "Anti-inflamatório (AINE)",
       "rxcui": "307296"
@@ -3290,7 +3334,8 @@
         "Doralfebre",
         "Tabcin",
         "Trimedal",
-        "Valoron"
+        "Valoron",
+        "Alivium"
       ],
       "category": "Analgésico/Antipirético",
       "rxcui": "161"
@@ -3423,7 +3468,9 @@
         "Duzor",
         "Dorilen Dip",
         "Novalgina",
-        "Novalgina Infantil"
+        "Novalgina Infantil",
+        "Sedalive",
+        "Doraliv"
       ],
       "category": "Analgésico/Antipirético",
       "rxcui": "3523"
@@ -4084,7 +4131,8 @@
         "Dextaflam",
         "Unidexa",
         "Corticoidex",
-        "DEXAGIL"
+        "DEXAGIL",
+        "Maxidex"
       ],
       "category": "Corticosteroide",
       "rxcui": "3264"
@@ -4174,7 +4222,8 @@
         "Epizetol",
         "Anoril",
         "Lafergs - Carbamazepina",
-        "Teucarba"
+        "Teucarba",
+        "Proleptol"
       ],
       "category": "Anticonvulsivante",
       "rxcui": "2002"
@@ -4311,7 +4360,8 @@
         "Tam",
         "Antara Iv",
         "Elizip",
-        "Antara"
+        "Antara",
+        "Vetyr Xr"
       ],
       "category": "Anticonvulsivante",
       "rxcui": "114477"
@@ -4336,7 +4386,8 @@
         "Ritop",
         "Toduze",
         "Topiramato (port.344/98 - Lista C1)",
-        "Topirex"
+        "Topirex",
+        "Amato Xr"
       ],
       "category": "Anticonvulsivante",
       "rxcui": "38404"
@@ -4506,7 +4557,8 @@
         "Uniclozapin",
         "Clozapina",
         "Clopar",
-        "Xynaz"
+        "Xynaz",
+        "Vidmax"
       ],
       "category": "Antipsicótico",
       "rxcui": "2626"
@@ -4725,7 +4777,8 @@
         "Fenozan",
         "Brofentec",
         "Fenatec",
-        "Bromotec"
+        "Bromotec",
+        "Suprafen"
       ],
       "category": "Broncodilatador",
       "rxcui": "4333"
@@ -5366,7 +5419,9 @@
         "Catarse Odt",
         "Menelat Odt",
         "Myzapy",
-        "Myrtz Odt"
+        "Myrtz Odt",
+        "Myrzen Odt",
+        "Zapire"
       ],
       "category": "Antidepressivo",
       "rxcui": "15996"
@@ -6248,7 +6303,8 @@
         "Dezlorbe",
         "Superhist Odt",
         "Desotidex",
-        "Desairon"
+        "Desairon",
+        "Zalextel"
       ],
       "category": "Anti-histamínico",
       "rxcui": "275635"
@@ -6867,7 +6923,8 @@
         "Lactulona",
         "Laquixan",
         "Lactosan",
-        "Lactulosum"
+        "Lactulosum",
+        "Laxfar"
       ],
       "category": "Laxativo",
       "rxcui": "6218"
@@ -7367,7 +7424,8 @@
         "Lqfe Isoniazida",
         "Isoniazida",
         "Nuplam - Isoniazida",
-        "Iquego-Isoniazida"
+        "Iquego-Isoniazida",
+        "Ison"
       ],
       "category": "Antituberculoso",
       "rxcui": "6038"
@@ -7544,7 +7602,8 @@
         "Abelcet",
         "Fungi B",
         "Tricanfor",
-        "Fungicina"
+        "Fungicina",
+        "Anfo B"
       ],
       "category": "Antifúngico"
     },
@@ -8005,7 +8064,22 @@
         "Epivir",
         "Zeffix",
         "Lamivudina EMS",
-        "Lamivudina Eurofarma"
+        "Lamivudina Eurofarma",
+        "Ivb - Lamivudina",
+        "Lami",
+        "Furp-Lamivudina",
+        "Vudirax",
+        "Lamirax",
+        "Iquego-Lamivudina",
+        "Lamiden",
+        "Lafepe- Lamivudina Hbv",
+        "Lamivudina",
+        "Lamivudina (port. 344/98 Lista C 4)",
+        "Zilamax",
+        "Lamivudina (port 344/98 Lista C4)",
+        "Virtrat",
+        "Lamivudina (portaria 344/98 Lista C4)",
+        "Farmanguinhos -lamivudina"
       ],
       "category": "Antirretroviral",
       "rxcui": "6472"
@@ -8015,7 +8089,26 @@
       "brands": [
         "Retrovir",
         "AZT",
-        "Zidovudina EMS"
+        "Zidovudina EMS",
+        "Zidovirax",
+        "Far-Manguinhos Zidovudina",
+        "Zidovudina",
+        "Furp - Zidovudina",
+        "Provudir",
+        "Revirax",
+        "Zidovir",
+        "Zivodil",
+        "Zidovudina (port 344/98 L-C4)",
+        "Iquego-Zidovudina",
+        "Zydovin",
+        "Zivudin",
+        "Zidix",
+        "Lafepe Zidovudina",
+        "Unizidovudax",
+        "Virozid",
+        "Lifal- Zidovudina",
+        "Zidoviral",
+        "Funed-Zidovudina"
       ],
       "category": "Antirretroviral",
       "rxcui": "11781"
@@ -8747,7 +8840,8 @@
         "Anulov",
         "Saya Control",
         "Jaydess",
-        "Pozato Uni"
+        "Pozato Uni",
+        "Pilem Uno"
       ],
       "category": "Contraceptivo",
       "rxcui": "6373"
@@ -8903,7 +8997,16 @@
         "Resyniv",
         "Noclar",
         "Obodence",
-        "Xgeva (denosumabe)"
+        "Xgeva (denosumabe)",
+        "Conexxence",
+        "Bomyntra",
+        "Stoboclo",
+        "D Mob",
+        "Slot",
+        "Vevzuo",
+        "Osenvelt",
+        "Jubereq",
+        "Osvyrti"
       ],
       "category": "Osteoporose/Oncológico",
       "rxcui": "993449"
@@ -8922,7 +9025,8 @@
       "brands": [
         "Sandostatin",
         "Acetato de Octreotida",
-        "Octride"
+        "Octride",
+        "Octreoscan"
       ],
       "category": "Hormônio",
       "rxcui": "7515"
@@ -8930,7 +9034,12 @@
     {
       "genericName": "Ácido Tranexâmico",
       "brands": [
-        "Transamin"
+        "Transamin",
+        "Ácido Tranexâmico",
+        "Ryvka",
+        "Hemoblock",
+        "Trexacont",
+        "Traneger"
       ],
       "category": "Hematopoético",
       "rxcui": "10318"
@@ -9244,7 +9353,12 @@
     {
       "genericName": "Decitabina",
       "brands": [
-        "Dacogen"
+        "Dacogen",
+        "Decitabina",
+        "Dechimia",
+        "Altryxen",
+        "Redtibin",
+        "Deci"
       ],
       "category": "Oncológico",
       "rxcui": "135329"
@@ -9315,7 +9429,8 @@
         "Lassya",
         "Lenangio",
         "Nuvyor",
-        "Lenalidomida"
+        "Lenalidomida",
+        "Zelazi"
       ],
       "category": "Oncológico",
       "rxcui": "342369"
@@ -9556,7 +9671,8 @@
         "Herzuma",
         "Trazimera",
         "Bio-Manguinhos Trastuzumabe",
-        "Ontruzant"
+        "Ontruzant",
+        "Tuznue"
       ],
       "category": "Oncológico",
       "rxcui": "224905"
@@ -10218,7 +10334,9 @@
         "Kedaxyl",
         "Pilox",
         "Meo",
-        "Revipel"
+        "Revipel",
+        "Folius",
+        "Eniagor Sec"
       ],
       "category": "Anti-hipertensivo/Dermatológico",
       "rxcui": "6984"
@@ -10374,7 +10492,10 @@
         "Sucrofer",
         "Zelazafer",
         "Ferropurum",
-        "Sacfer"
+        "Sacfer",
+        "Sufexion",
+        "Suprafen",
+        "Anrov"
       ],
       "category": "Suplemento",
       "rxcui": "6581"
@@ -11123,7 +11244,9 @@
         "Fems",
         "Gino-Canesten",
         "Ermicotizol",
-        "Clogen"
+        "Clogen",
+        "Micotrat",
+        "Cystexgino"
       ],
       "category": "Outros",
       "rxcui": "2623"
@@ -11324,14 +11447,24 @@
     {
       "genericName": "Antitrombina III",
       "brands": [
-        "ANTITROMBINA III IMMUNO"
+        "ANTITROMBINA III IMMUNO",
+        "At Iii Baxter",
+        "Kybernin P",
+        "Trhombate Iii",
+        "Antitrombina Iii Grifols"
       ],
       "category": "Anticoagulante"
     },
     {
       "genericName": "Pamidronato dissódico",
       "brands": [
-        "AREDIA"
+        "AREDIA",
+        "Pamilibbs",
+        "Pamired",
+        "Fauldpami",
+        "Melidronato",
+        "Pamidronato Dissódico",
+        "Pamidrom"
       ],
       "category": "Osteoporose"
     },
@@ -11352,14 +11485,24 @@
     {
       "genericName": "Moclobemida",
       "brands": [
-        "AURORIX"
+        "AURORIX",
+        "Moclobemida",
+        "Mocloxin",
+        "Vivactil"
       ],
       "category": "Antidepressivo"
     },
     {
       "genericName": "Aztreonam",
       "brands": [
-        "AZACTAM"
+        "AZACTAM",
+        "Itatreonam",
+        "Azeus",
+        "Aztreonam",
+        "Azetram",
+        "Azanem",
+        "Uni Aztrenam",
+        "Azaxil"
       ],
       "category": "Antibiótico"
     },
@@ -11376,7 +11519,26 @@
     {
       "genericName": "Acebrofilina",
       "brands": [
-        "Acebrofilina"
+        "Acebrofilina",
+        "Brondilat",
+        "Hiflux",
+        "Dilabronco",
+        "Acybrothos",
+        "Filinar",
+        "Brondyneo",
+        "Brisa",
+        "Dismucal",
+        "Brontek",
+        "Bronfilil",
+        "Expecdilat",
+        "Broncolex",
+        "Melysse",
+        "Brismucol",
+        "Respiran",
+        "Acedilat",
+        "Lisomuc",
+        "Broncomucol",
+        "Filinar G"
       ],
       "category": "Mucolítico"
     },
@@ -11384,7 +11546,17 @@
       "genericName": "Aceclofenaco",
       "brands": [
         "Aceclo-gran",
-        "Aceflor"
+        "Aceflor",
+        "Dflax",
+        "Aceclofenaco",
+        "Proflam",
+        "Cecoflan",
+        "Algifenaco",
+        "Cecofene",
+        "Flandy",
+        "Febupen",
+        "Fenloc",
+        "Aceclofenac"
       ],
       "category": "Anti-inflamatório (AINE)"
     },
@@ -11406,7 +11578,12 @@
       "genericName": "Ácido zoledrônico",
       "brands": [
         "Aclasta",
-        "Zometa"
+        "Zometa",
+        "Zoledra",
+        "Ácido Zoledrônico",
+        "Blaztere",
+        "Zobone",
+        "Zodney"
       ],
       "category": "Osteoporose"
     },
@@ -11421,7 +11598,17 @@
       "genericName": "Risedronato sódico",
       "brands": [
         "Actonel",
-        "Actonel Chronos"
+        "Actonel Chronos",
+        "Risedronato Sódico",
+        "Risedronel",
+        "Risonato",
+        "Osteoblock",
+        "Indosso",
+        "Risedross",
+        "Ridroto",
+        "Osteotrat Xr",
+        "Fixenato",
+        "Dorto"
       ],
       "category": "Osteoporose"
     },
@@ -11429,7 +11616,13 @@
       "genericName": "Adapaleno",
       "brands": [
         "DIFFERIN",
-        "Deriva Micro"
+        "Deriva Micro",
+        "Belpele",
+        "Adapaleno",
+        "Adapel",
+        "Alene",
+        "Dalap",
+        "Adacne"
       ],
       "category": "Dermatológico"
     },
@@ -11437,21 +11630,62 @@
       "genericName": "Adenosina",
       "brands": [
         "Adenocard",
-        "Adenon"
+        "Adenon",
+        "Adenosina",
+        "Lowe"
       ],
       "category": "Antiarrítmico"
     },
     {
       "genericName": "Insulina humana",
       "brands": [
-        "Afrezza"
+        "Afrezza",
+        "Insuman",
+        "Humulin 70n/30r",
+        "Lqfex - Insulina Humana R",
+        "Funed Insulina R",
+        "Wosulin R",
+        "Biohulin L",
+        "Novolin 70/30",
+        "Biohulin 70/30",
+        "Biohulin 90/10",
+        "Insuneo N",
+        "Insunorm N",
+        "Exubera",
+        "Humulin R",
+        "Novolin 80/20",
+        "Biohulin Nph",
+        "Insunorm 70/30",
+        "Insugen R",
+        "Ivb - Insulina Humana R",
+        "Insugen 70/30",
+        "Wosulin 70/30",
+        "Insunorm R",
+        "Biohulin U",
+        "Novolin N",
+        "Insulina Humana Recombinante Nph",
+        "Novolin R",
+        "Novolin U",
+        "Novolin 90/10",
+        "Biohulin 80/20",
+        "Insuliv R",
+        "Bahiafarma Insulina Humana Nph",
+        "Insulina Humana Recombinante R",
+        "Insulina",
+        "Novolin L",
+        "Bahiafarma Insulina Humana R"
       ],
       "category": "Antidiabético"
     },
     {
       "genericName": "Alfaepoetina",
       "brands": [
-        "Alfaepoetina"
+        "Alfaepoetina",
+        "Eritromax",
+        "Eritropoietina",
+        "Hemoprex",
+        "Eprex",
+        "Hemax Eritron"
       ],
       "category": "Hematopoético"
     },
@@ -11480,14 +11714,20 @@
     {
       "genericName": "Ranitidina",
       "brands": [
-        "Antak"
+        "Antak",
+        "Bloculcer",
+        "Helicid",
+        "Radine",
+        "Ranitrat",
+        "Lafergs - Ranitidina"
       ],
       "category": "Gastroprotetor"
     },
     {
       "genericName": "Insulina glulisina",
       "brands": [
-        "Apidra Solostar"
+        "Apidra Solostar",
+        "Apidra"
       ],
       "category": "Antidiabético"
     },
@@ -11495,21 +11735,37 @@
       "genericName": "Citarabina",
       "brands": [
         "Aracytin",
-        "Aracytin® CS"
+        "Aracytin® CS",
+        "Citarabina",
+        "Fauldcita",
+        "Darbin",
+        "Serotabir",
+        "Tabine",
+        "Alexan",
+        "Ara-C",
+        "Laracit",
+        "Cytos",
+        "Depocyt",
+        "Bedfordcyt",
+        "Citarax"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Sulbutiamina",
       "brands": [
-        "Arcalion"
+        "Arcalion",
+        "Sulbutiamina"
       ],
       "category": "Suplemento"
     },
     {
       "genericName": "Exemestano",
       "brands": [
-        "Aromasin"
+        "Aromasin",
+        "Emah",
+        "Exemestano",
+        "Proexty"
       ],
       "category": "Oncológico"
     },
@@ -11545,14 +11801,28 @@
     {
       "genericName": "Latanoprosta",
       "brands": [
-        "Arulatan"
+        "Arulatan",
+        "Latanoprosta",
+        "Drenatan",
+        "Xalatan",
+        "Volata",
+        "Nolaprost",
+        "Glopol",
+        "Xaloftal",
+        "Tivefree",
+        "Monolatan",
+        "Latanis"
       ],
       "category": "Oftalmológico"
     },
     {
       "genericName": "Teriflunomida",
       "brands": [
-        "Aubagio"
+        "Aubagio",
+        "Teriflunomida",
+        "Emnyra",
+        "Ryfluna",
+        "Klamy"
       ],
       "category": "Imunossupressor"
     },
@@ -11584,7 +11854,16 @@
       "brands": [
         "Bactroban",
         "Mupirox",
-        "Supirocin"
+        "Supirocin",
+        "Bactroneo",
+        "Bacrocin",
+        "Dermopirox",
+        "Mupirocina",
+        "Mupifol",
+        "Bactocin",
+        "Mupir",
+        "Pirocitom",
+        "Dermoban"
       ],
       "category": "Antibiótico"
     },
@@ -11592,7 +11871,17 @@
       "genericName": "Dipropionato de beclometasona",
       "brands": [
         "Beclonato",
-        "Beclosol Nasal Spray"
+        "Beclosol Nasal Spray",
+        "Beclosol",
+        "Clenil Hfa",
+        "Clenil",
+        "Ailuk",
+        "Dipropionato De Beclometasona",
+        "Beclonasal",
+        "Alerfin",
+        "Miflasona",
+        "Beclort",
+        "Diprosec"
       ],
       "category": "Corticosteroide"
     },
@@ -11601,7 +11890,18 @@
       "brands": [
         "BeneFix",
         "FATOR ANTI-HEMOFÍLICO IX",
-        "FATOR IX 250/500 UI"
+        "FATOR IX 250/500 UI",
+        "Bebulin",
+        "Immunine",
+        "Fator Ix De Coagulação Hemobrás",
+        "Aimafix",
+        "Berinin P",
+        "Fator Ix Grifols",
+        "Alphanine",
+        "Octanine F",
+        "Replenine - Vf",
+        "Betafact",
+        "Mononine"
       ],
       "category": "Hematopoético"
     },
@@ -11622,14 +11922,27 @@
     {
       "genericName": "Besilato de Atracúrio",
       "brands": [
-        "Besilato De Atracúrio"
+        "Besilato De Atracúrio",
+        "Sitrac",
+        "Tracrium",
+        "Besitrac",
+        "Litracur",
+        "Abbottracurium",
+        "Tracur"
       ],
       "category": "Relaxante Muscular"
     },
     {
       "genericName": "Besilato de Cisatracúrio",
       "brands": [
-        "Besilato de Cisatracúrio"
+        "Besilato de Cisatracúrio",
+        "Bedeci",
+        "Nimbium",
+        "Volcis",
+        "Tracur Cs",
+        "Cis",
+        "Cisauni",
+        "Nosint"
       ],
       "category": "Relaxante Muscular"
     },
@@ -11667,21 +11980,44 @@
     {
       "genericName": "Bezafibrato",
       "brands": [
-        "Cedur Retard"
+        "Cedur Retard",
+        "Cedur",
+        "Bezafibrato",
+        "Bezalip",
+        "Celip",
+        "Bimedol",
+        "Ludu"
       ],
       "category": "Hipolipemiante"
     },
     {
       "genericName": "Bicalutamida",
       "brands": [
-        "Casodex"
+        "Casodex",
+        "Bycal",
+        "Bicalutamida",
+        "Gepeprostin",
+        "Lutamidal",
+        "Bycal 150"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Bimatoprosta",
       "brands": [
-        "Bimagan"
+        "Bimagan",
+        "Luptas",
+        "Latisse",
+        "Ocubim",
+        "Bimatoprosta",
+        "Bimaprost",
+        "Glaucur",
+        "Lumigan",
+        "Topgant",
+        "Visiodere",
+        "Ocubin",
+        "Glamigan",
+        "Visan"
       ],
       "category": "Oftalmológico"
     },
@@ -11695,7 +12031,15 @@
     {
       "genericName": "Alendronato de Sódio",
       "brands": [
-        "Boneprev"
+        "Boneprev",
+        "Alendronato De Sodio",
+        "Ostrazil",
+        "Alenost",
+        "Fosamax",
+        "Minusorb",
+        "Alendrin",
+        "Bonagran",
+        "Osteofar"
       ],
       "category": "Osteoporose"
     },
@@ -11709,14 +12053,22 @@
     {
       "genericName": "Brometo de Pancurônio",
       "brands": [
-        "Pancuron"
+        "Pancuron",
+        "Brometo De Pancurônio",
+        "Pancurônio"
       ],
       "category": "Relaxante Muscular"
     },
     {
       "genericName": "Brometo de Rocurônio",
       "brands": [
-        "Brometo de Rocurônio"
+        "Brometo de Rocurônio",
+        "Esmeron",
+        "Unirez",
+        "Rocuron",
+        "Bloqueron",
+        "Misck",
+        "Romeran"
       ],
       "category": "Relaxante Muscular"
     },
@@ -11737,7 +12089,10 @@
     {
       "genericName": "Bussulfano",
       "brands": [
-        "Busilvex"
+        "Busilvex",
+        "Myleran",
+        "Bussulfano",
+        "Buxilfam"
       ],
       "category": "Oncológico"
     },
@@ -11746,7 +12101,8 @@
       "brands": [
         "CEFACLOREN",
         "Ceclor",
-        "Ceclor BD"
+        "Ceclor BD",
+        "Cefaclor"
       ],
       "category": "Antibiótico"
     },
@@ -11754,7 +12110,9 @@
       "genericName": "Cefotaxima",
       "brands": [
         "CEFOTAXIMA 1.000 mg",
-        "CLAFORAN"
+        "CLAFORAN",
+        "Losporin",
+        "Cefotamax"
       ],
       "category": "Antibiótico"
     },
@@ -11769,7 +12127,26 @@
     {
       "genericName": "Clorpropamida",
       "brands": [
-        "Diabinese"
+        "Diabinese",
+        "Amida",
+        "Diabecontrol",
+        "Pramidalin",
+        "Panpromid",
+        "Glicorp",
+        "Diapramid",
+        "Furp - Clorpropamida",
+        "Lafepe - Clorpropamida",
+        "Diaclor",
+        "Clorpromini",
+        "Far-Manguinhos Clorpropramida",
+        "Propatom",
+        "Abinesil",
+        "Clorpropamida",
+        "Clorpropamin",
+        "Lqfex - Clorpropamida",
+        "Iquego-Clorpropamida",
+        "Lfm - Clorpropamida",
+        "Nuplam - Clorpropamida"
       ],
       "category": "Antidiabético"
     },
@@ -11783,14 +12160,19 @@
     {
       "genericName": "Indinavir",
       "brands": [
-        "CRIXIVAN"
+        "CRIXIVAN",
+        "Farmanguinhos-Indinavir"
       ],
       "category": "Antirretroviral"
     },
     {
       "genericName": "Cabazitaxel",
       "brands": [
-        "Cabazitaxel"
+        "Cabazitaxel",
+        "Jevtana",
+        "Cabazred",
+        "Proazitax",
+        "Caab"
       ],
       "category": "Oncológico"
     },
@@ -11805,14 +12187,27 @@
       "genericName": "Calcitriol",
       "brands": [
         "Calcijex",
-        "Rocaltrol"
+        "Rocaltrol",
+        "Sigmatriol",
+        "Bonefix",
+        "Ostriol",
+        "Silkis",
+        "Calcitriol",
+        "Calcitrimax"
       ],
       "category": "Vitamina"
     },
     {
       "genericName": "Deflazacorte",
       "brands": [
-        "Calcort"
+        "Calcort",
+        "Deflazacorte",
+        "Deflaimmun",
+        "Flazal",
+        "Deflanil",
+        "Cortoid",
+        "Denacen",
+        "Flaz-Cort"
       ],
       "category": "Corticosteroide"
     },
@@ -11862,7 +12257,18 @@
     {
       "genericName": "Ciprofibrato",
       "brands": [
-        "Cibrato"
+        "Cibrato",
+        "Ravuma",
+        "Cipide",
+        "Lipneo",
+        "Teulenn",
+        "Ciprofibrato",
+        "Ciprolip",
+        "Lipfite",
+        "Cipoflou",
+        "Oroxadin",
+        "Lipless",
+        "Avencor"
       ],
       "category": "Hipolipemiante"
     },
@@ -11882,7 +12288,16 @@
     {
       "genericName": "Ciclopirox Olamina",
       "brands": [
-        "Loprox"
+        "Loprox",
+        "Ciclopirox Olamina",
+        "Antifunox",
+        "Derm Prox",
+        "Micofunox",
+        "Unesia",
+        "Mupirox",
+        "Celamina",
+        "Ciclopirox- Olamina",
+        "Fungirox"
       ],
       "category": "Antifúngico"
     },
@@ -11903,7 +12318,8 @@
     {
       "genericName": "Clobetasol",
       "brands": [
-        "Clobesol"
+        "Clobesol",
+        "Psogreen"
       ],
       "category": "Corticosteroide"
     },
@@ -11917,14 +12333,41 @@
     {
       "genericName": "Cloreto de Potássio",
       "brands": [
-        "Slow-K"
+        "Slow-K",
+        "Hypot",
+        "Cotass",
+        "Ionclor",
+        "Cloreto De Potassio",
+        "Cloreto De Potassio  Halex Istar",
+        "Cloreto De Potássio 19,1%",
+        "Cloreto De Potássio 10%",
+        "Lento Kalium",
+        "Solução De Cloreto De Potassio",
+        "Nutrássio",
+        "Repotas",
+        "Isofarma-Solução De Cloreto De Potássio",
+        "Clofan",
+        "Supritass",
+        "Furp - Cloreto De Potassio",
+        "Clotássio",
+        "Laqfa-Cloreto De Potassio",
+        "Suple - K",
+        "Comprimidos Efervescentes De Cloreto De Potássio",
+        "Santisa Cloreto De Potassio",
+        "Texon Cloreto De Potássio",
+        "Coreto De Potássio",
+        "Liposeron"
       ],
       "category": "Suplemento"
     },
     {
       "genericName": "Colistimetato de Sódio",
       "brands": [
-        "Colistimetato de Sódio"
+        "Colistimetato de Sódio",
+        "Colomycin",
+        "Promixin",
+        "Colis-Tek",
+        "Colohaler"
       ],
       "category": "Antibiótico"
     },
@@ -11952,7 +12395,8 @@
     {
       "genericName": "Penicilamina",
       "brands": [
-        "Cuprimine"
+        "Cuprimine",
+        "Penicilamina"
       ],
       "category": "Outros"
     },
@@ -11964,7 +12408,27 @@
         "Hizentra",
         "Imunoglobulin",
         "SANDOGLOBULINA",
-        "Gammar"
+        "Gammar",
+        "Tegeline",
+        "Pentaglobin",
+        "Blauimuno",
+        "Imunoglobulina Humana",
+        "Panzyga",
+        "Flebogamma",
+        "Gammanorm",
+        "Imunoglobulina Humana Hemobrás",
+        "Gamaglobulina Im Grifols",
+        "Octagam",
+        "Igvena",
+        "Gamunex",
+        "Biogam",
+        "Intragam P",
+        "Xembify",
+        "Keyven",
+        "Imunoglobulina Humana Normal Liofilizada",
+        "Imunoglobulina Humana Normal 6%",
+        "Venimmuna N",
+        "Gammaplex"
       ],
       "category": "Imunobiológico"
     },
@@ -11982,7 +12446,16 @@
         "Hyabak 0,15%",
         "Hylo-Comod",
         "Hylo-Gel",
-        "Euflexxa"
+        "Euflexxa",
+        "Lunah",
+        "Suplasyn",
+        "Polireumin",
+        "Hiluropt",
+        "Suprahyal",
+        "Hyalomb",
+        "Laxime",
+        "Biolon Prime",
+        "Biolon"
       ],
       "category": "Urológico"
     },
@@ -12011,7 +12484,9 @@
     {
       "genericName": "Dicloridrato de quinina",
       "brands": [
-        "DICLORIDRATO DE QUININA"
+        "DICLORIDRATO DE QUININA",
+        "Plasquinin",
+        "Quinin"
       ],
       "category": "Antiparasitário"
     },
@@ -12020,21 +12495,32 @@
       "brands": [
         "DOBUTIL",
         "DOBUTREX em Bolsa Plástica",
-        "Dobutrex"
+        "Dobutrex",
+        "Inotam"
       ],
       "category": "Cardiovascular"
     },
     {
       "genericName": "Droperidol",
       "brands": [
-        "DROPERDAL 2,5MG/ML 50AP. 1ML"
+        "DROPERDAL 2,5MG/ML 50AP. 1ML",
+        "Droperdal",
+        "Neoperidil"
       ],
       "category": "Antipsicótico"
     },
     {
       "genericName": "Dacarbazina",
       "brands": [
-        "Dacarbazina"
+        "Dacarbazina",
+        "Evodazin",
+        "Dacarzin",
+        "Asercit",
+        "Baxcarbas",
+        "Detimedac",
+        "D.t.i.",
+        "Fauldacar",
+        "Dacarb"
       ],
       "category": "Oncológico"
     },
@@ -12069,14 +12555,19 @@
         "Micogyn",
         "Miconil",
         "Micozen Creme vaginal",
-        "Micofim creme"
+        "Micofim creme",
+        "Micotarin",
+        "Ketogin"
       ],
       "category": "Antifúngico"
     },
     {
       "genericName": "Flurazepam",
       "brands": [
-        "Dalmadorm"
+        "Dalmadorm",
+        "Lunipax",
+        "Diazepina",
+        "Somnitex"
       ],
       "category": "Benzodiazepínico"
     },
@@ -12097,7 +12588,9 @@
     {
       "genericName": "Desflurano",
       "brands": [
-        "Desforane"
+        "Desforane",
+        "Desforane (port 344/98 - Lista C-1)",
+        "Desflurano ( Port 344/98 Lt C1)"
       ],
       "category": "Anestésico"
     },
@@ -12118,7 +12611,21 @@
     {
       "genericName": "Dienogeste",
       "brands": [
-        "Dienogeste"
+        "Dienogeste",
+        "Alluny",
+        "Dinorá",
+        "Intime",
+        "Kalist",
+        "Lurend",
+        "Dine",
+        "Allurene",
+        "Pietra Ed",
+        "Alurax",
+        "Meluren",
+        "Visabelle",
+        "Diost",
+        "Ludili Ed",
+        "Alandre"
       ],
       "category": "Hormônio Feminino"
     },
@@ -12146,7 +12653,8 @@
     {
       "genericName": "Ácido gadotérico",
       "brands": [
-        "Dotarem"
+        "Dotarem",
+        "Clariscan"
       ],
       "category": "Outros"
     },
@@ -12160,7 +12668,9 @@
     {
       "genericName": "Didrogesterona",
       "brands": [
-        "Duphaston"
+        "Duphaston",
+        "Didrogesterona",
+        "Lumigest"
       ],
       "category": "Hormônio Feminino"
     },
@@ -12175,7 +12685,9 @@
     {
       "genericName": "Asparaginase",
       "brands": [
-        "ELSPAR"
+        "ELSPAR",
+        "Spectrila",
+        "L-Asparaginase"
       ],
       "category": "Oncológico"
     },
@@ -12210,7 +12722,9 @@
       "genericName": "Enflurano",
       "brands": [
         "ETRANE",
-        "Enfluran"
+        "Enfluran",
+        "Enflurano",
+        "Enuran"
       ],
       "category": "Anestésico"
     },
@@ -12232,7 +12746,21 @@
       "genericName": "Oxaliplatina",
       "brands": [
         "Eloxatin",
-        "Evoxali"
+        "Evoxali",
+        "Oxalimeiz",
+        "Oxaliplatina",
+        "Oxa-Platin",
+        "Collectro",
+        "Tevaoxali",
+        "O - Plat",
+        "Uxalun",
+        "Liboxal",
+        "Oxa",
+        "Tarckoplatin",
+        "Oxalibbs",
+        "Oxplaty",
+        "Bioezulen",
+        "Dosaplatin"
       ],
       "category": "Oncológico"
     },
@@ -12268,14 +12796,20 @@
     {
       "genericName": "Epinefrina",
       "brands": [
-        "Epinefrina"
+        "Epinefrina",
+        "Adren",
+        "Dyspné-Inhal",
+        "Lqfex- Epinefrina",
+        "Hyfren",
+        "Adren Ped"
       ],
       "category": "Cardiovascular"
     },
     {
       "genericName": "Eritropoietina",
       "brands": [
-        "Eritropoietina"
+        "Eritropoietina",
+        "Relipoietin"
       ],
       "category": "Hematopoético"
     },
@@ -12296,28 +12830,50 @@
     {
       "genericName": "Pirfenidona",
       "brands": [
-        "Esbriet"
+        "Esbriet",
+        "Pirfenidona",
+        "Egurinel",
+        "Esdona"
       ],
       "category": "Outros"
     },
     {
       "genericName": "Estriol",
       "brands": [
-        "Estrionil"
+        "Estrionil",
+        "Estriopax",
+        "Estriol",
+        "Stele",
+        "Ovestrion",
+        "Estril",
+        "Hormocervix",
+        "Vagestril"
       ],
       "category": "Hormônio Feminino"
     },
     {
       "genericName": "Etodolaco",
       "brands": [
-        "Etodolaco"
+        "Etodolaco",
+        "Zutak",
+        "Larc",
+        "Flanolaco",
+        "Ketalgi",
+        "Dueforzi",
+        "Ipaglin",
+        "Todoc",
+        "Flancox",
+        "Etod",
+        "Dore"
       ],
       "category": "Anti-inflamatório (AINE)"
     },
     {
       "genericName": "Etomidato",
       "brands": [
-        "Hypnomidate"
+        "Hypnomidate",
+        "Eptomydex",
+        "Etomidato"
       ],
       "category": "Anestésico"
     },
@@ -12338,7 +12894,19 @@
     {
       "genericName": "Fulvestranto",
       "brands": [
-        "FASLODEX"
+        "FASLODEX",
+        "Fulvestranto",
+        "Fulvafit",
+        "Fuvex",
+        "Supreniq",
+        "Bryst",
+        "Poemmy",
+        "Eranful",
+        "Seletiv",
+        "Fulvy",
+        "Vequile",
+        "Mylveston",
+        "Rezimorp"
       ],
       "category": "Oncológico"
     },
@@ -12346,28 +12914,58 @@
       "genericName": "Fator VIII de coagulação",
       "brands": [
         "FATOR VIII - BIOTEST SDH",
-        "Koate DVI"
+        "Koate DVI",
+        "Beriate P",
+        "Immunate",
+        "Immunate S/d",
+        "Biostate",
+        "Hemofil M",
+        "Factane",
+        "Octavi Sdoptimum",
+        "Fator Viii De Coagulação Hemobrás",
+        "Fanhdi",
+        "Recombinate",
+        "Emoclot",
+        "Hemofil",
+        "Kogenate Fs",
+        "Kryobulin Concentrado De Fator Viii Humano",
+        "Fator Viii Biotest Sdh",
+        "Alphanate"
       ],
       "category": "Hematopoético"
     },
     {
       "genericName": "Betacaroteno",
       "brands": [
-        "FDC Betacaroteno"
+        "FDC Betacaroteno",
+        "Zirvit Beta",
+        "Vitervit Beta",
+        "Fdc Betacaroteno 15 Mg"
       ],
       "category": "Vitamina"
     },
     {
       "genericName": "Cianocobalamina",
       "brands": [
-        "FDC VIT B-12"
+        "FDC VIT B-12",
+        "Epactiv B12",
+        "Medat",
+        "Bedozil",
+        "Cianon -  B12",
+        "Fdc - Vit B12",
+        "Amicored",
+        "Cianobevit",
+        "Solucao Injetavel Vitamina B 12 500 Mcg",
+        "Cianocobalamina",
+        "Cianon B12"
       ],
       "category": "Vitamina"
     },
     {
       "genericName": "Fenilbutazona",
       "brands": [
-        "Butazona Cálcica"
+        "Butazona Cálcica",
+        "Fenilbutazona"
       ],
       "category": "Anti-inflamatório (AINE)"
     },
@@ -12389,7 +12987,8 @@
     {
       "genericName": "Halotano",
       "brands": [
-        "FLUOTHANE"
+        "FLUOTHANE",
+        "Tanohalo"
       ],
       "category": "Anestésico"
     },
@@ -12405,7 +13004,12 @@
     {
       "genericName": "Isoflurano",
       "brands": [
-        "FORANE"
+        "FORANE",
+        "Isoflurano",
+        "Isoforine",
+        "Isoran",
+        "Isothane",
+        "Isoihn"
       ],
       "category": "Anestésico"
     },
@@ -12413,14 +13017,24 @@
       "genericName": "Saquinavir",
       "brands": [
         "FORTOVASE",
-        "INVIRASE"
+        "INVIRASE",
+        "Svir"
       ],
       "category": "Antirretroviral"
     },
     {
       "genericName": "Sulfadiazina",
       "brands": [
-        "FURP-Sulfadiazina"
+        "FURP-Sulfadiazina",
+        "Furp - Sulfadiazina",
+        "Sulfadiazina",
+        "Sulfazina",
+        "Suladrin",
+        "Far -manguinhos Sulfadiazina",
+        "Sulff",
+        "Lifal -sulfadiazina",
+        "Sulfarocha",
+        "Sulfasedar"
       ],
       "category": "Antibiótico"
     },
@@ -12434,7 +13048,8 @@
     {
       "genericName": "Fampridina",
       "brands": [
-        "Fampyra"
+        "Fampyra",
+        "Fampridina"
       ],
       "category": "Outros"
     },
@@ -12464,7 +13079,11 @@
       "brands": [
         "Floratil",
         "Floratil AT",
-        "Repoflor"
+        "Repoflor",
+        "Tamaflora",
+        "Pieno",
+        "Flomicin",
+        "Equiflora"
       ],
       "category": "Antidiarreico"
     },
@@ -12487,21 +13106,49 @@
         "Mucocetil",
         "Nac",
         "Pneumucil",
-        "FLUCISTEIN"
+        "FLUCISTEIN",
+        "Acetilcisteína",
+        "Nacflu",
+        "Pulnar",
+        "Mucos Expec",
+        "Fluiteína",
+        "Pulmonare",
+        "Cisteil",
+        "Cetikline",
+        "Aires",
+        "Cetilplex",
+        "Ancype",
+        "Fluicis",
+        "Mucolator",
+        "Bromuc"
       ],
       "category": "Mucolítico"
     },
     {
       "genericName": "Fluoruracila",
       "brands": [
-        "FLUORURACILA DA EUROFARMA"
+        "FLUORURACILA DA EUROFARMA",
+        "Fluoro - Uracil",
+        "Astafluorila",
+        "Fluoruracila",
+        "Neugrast",
+        "Flusan",
+        "Efurix",
+        "Fauldfluor",
+        "Fluctun"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Flutamida",
       "brands": [
-        "Flutamida"
+        "Flutamida",
+        "Flutamid",
+        "Tecnoflut",
+        "Eulexin",
+        "Midaflut",
+        "Flulem",
+        "Teflut"
       ],
       "category": "Oncológico"
     },
@@ -12525,7 +13172,12 @@
       "brands": [
         "Fulphila",
         "Neulastim",
-        "Pelgraz"
+        "Pelgraz",
+        "Pegtima",
+        "Ziextenzo",
+        "Bioce",
+        "Pegneucyte",
+        "Pegty"
       ],
       "category": "Hematopoético"
     },
@@ -12535,7 +13187,9 @@
         "Fumarato de Cetotifeno",
         "Zaditen Solução Oral",
         "Zaditen Xarope",
-        "Zaditen Colírio"
+        "Zaditen Colírio",
+        "Asdron",
+        "Asmalgin"
       ],
       "category": "Anti-histamínico"
     },
@@ -12556,7 +13210,9 @@
     {
       "genericName": "Glipizida",
       "brands": [
-        "GLIPIZIDA"
+        "GLIPIZIDA",
+        "Minidiab",
+        "Glipzida"
       ],
       "category": "Antidiabético"
     },
@@ -12605,7 +13261,10 @@
     {
       "genericName": "Antimoniato de meglumina",
       "brands": [
-        "Glucantime"
+        "Glucantime",
+        "Antimoniato De Meglumina",
+        "Lqfe-Antimoniato De Meglumina",
+        "Megluxil"
       ],
       "category": "Antiparasitário"
     },
@@ -12619,7 +13278,30 @@
     {
       "genericName": "Guaifenesina",
       "brands": [
-        "Guaifenesina"
+        "Guaifenesina",
+        "Bromax",
+        "Expectovic",
+        "Glyteol",
+        "Xarope Gfn",
+        "Frenotosse",
+        "Xarope Vick",
+        "Dimetapp Expectorante",
+        "Transpulmin Xarope Infantil",
+        "Expecvem",
+        "Transpulmin Xarope Adulto",
+        "Sedatux Mel",
+        "Mm Xarope",
+        "Broncofenil",
+        "Expectoflui",
+        "Tostrat",
+        "Pulmovic",
+        "Xarope Cimetosse",
+        "Guaiasyl",
+        "Glicotosse",
+        "Guavik",
+        "Expectoliv",
+        "Pulmol",
+        "Tindagripe"
       ],
       "category": "Mucolítico"
     },
@@ -12633,7 +13315,14 @@
     {
       "genericName": "Ifosfamida",
       "brands": [
-        "HOLOXANE"
+        "HOLOXANE",
+        "Ifosmark",
+        "Ifosfamida",
+        "Evolox",
+        "Ifosmida",
+        "Seromida",
+        "Lifos",
+        "Ifolem"
       ],
       "category": "Oncológico"
     },
@@ -12662,7 +13351,15 @@
     {
       "genericName": "Hidroquinona",
       "brands": [
-        "SOLAQUIN"
+        "SOLAQUIN",
+        "Lumiderm",
+        "Hidroquinona",
+        "Claquinona",
+        "Eldoquin",
+        "Cleankinol",
+        "Claripel",
+        "Hidropeek",
+        "Limpterm"
       ],
       "category": "Dermatológico"
     },
@@ -12677,7 +13374,17 @@
     {
       "genericName": "Hidroxiureia",
       "brands": [
-        "Hydrea"
+        "Hydrea",
+        "Hidroxiuréia",
+        "Astadrex",
+        "Tepev",
+        "Hydrine",
+        "Tepev  Ff",
+        "Leux",
+        "Oxeron",
+        "Hixu",
+        "Droxiureia",
+        "Siklos"
       ],
       "category": "Oncológico"
     },
@@ -12698,7 +13405,18 @@
         "Lidospray 10%",
         "Xylocaina",
         "Labcaína",
-        "Medicaína"
+        "Medicaína",
+        "Lidocaína",
+        "Dermomax",
+        "Lidospray",
+        "Lidcal",
+        "Topcaíne",
+        "Lidotopic",
+        "Lidocrem",
+        "Prodocaína",
+        "Topicaina",
+        "Toperma",
+        "Xylestesin"
       ],
       "category": "Anestésico"
     },
@@ -12712,7 +13430,13 @@
     {
       "genericName": "Fitomenadiona",
       "brands": [
-        "Hyvit K"
+        "Hyvit K",
+        "Menadion",
+        "Vita K",
+        "Kanakion Mm",
+        "Kavit",
+        "Eskavit",
+        "Vikatron"
       ],
       "category": "Vitamina"
     },
@@ -12735,7 +13459,11 @@
     {
       "genericName": "Palbociclibe",
       "brands": [
-        "Ibrance"
+        "Ibrance",
+        "Palbociclibe",
+        "Cydikriz",
+        "Sedecib",
+        "Agatha"
       ],
       "category": "Oncológico"
     },
@@ -12763,7 +13491,15 @@
     {
       "genericName": "Imiquimode",
       "brands": [
-        "Imiquimode"
+        "Imiquimode",
+        "Aldara",
+        "Imoxy",
+        "Imiquimode 50 Mg/g",
+        "Ixium",
+        "Ald Mune",
+        "Imik",
+        "Modik",
+        "Abelia"
       ],
       "category": "Dermatológico"
     },
@@ -12784,7 +13520,8 @@
     {
       "genericName": "Iopamidol",
       "brands": [
-        "Iopamiron"
+        "Iopamiron",
+        "Pamigraf"
       ],
       "category": "Outros"
     },
@@ -12812,7 +13549,10 @@
     {
       "genericName": "Dactinomicina",
       "brands": [
-        "K.U. DACTINOMYCIN"
+        "K.U. DACTINOMYCIN",
+        "Dactin",
+        "Cosmegen",
+        "K. U . Dactinomycin"
       ],
       "category": "Oncológico"
     },
@@ -12862,7 +13602,59 @@
         "ADEROGIL D3 Gotas",
         "Osteofix 200 UI",
         "Osteofix 400 UI",
-        "Osteofix 600 UI"
+        "Osteofix 600 UI",
+        "Dprev Caps",
+        "Vitamina D3",
+        "Tresdê",
+        "Sof D",
+        "Dropy-D",
+        "Vitamina D Cimed",
+        "Vitamina D",
+        "Dviterd3",
+        "Inpruv D",
+        "Altad",
+        "Doss",
+        "Depura",
+        "Mildê",
+        "Sany D",
+        "Vit. D Soleil Caps",
+        "Maisol",
+        "Vit. D Soleil",
+        "Font D",
+        "Delumi",
+        "Dprev",
+        "Ohde",
+        "Sanusole",
+        "Deforce",
+        "D3caps",
+        "Tryndê",
+        "Degen",
+        "Ohde Caps",
+        "Defull",
+        "Dprev Gotas",
+        "Sany D Caps",
+        "Dêlux",
+        "Damater D",
+        "Tua D3",
+        "Addera D3",
+        "Vitdera D3",
+        "Dvitta",
+        "Decole Caps",
+        "Altad Caps Dura",
+        "Demi-D",
+        "Vit. Bio D",
+        "Vitersol Dm",
+        "D.nova D3",
+        "Altad Caps",
+        "Plex-D3 Vitamin",
+        "Dphar",
+        "Provicta D",
+        "Ohde Caps Dura",
+        "Cygnus D",
+        "Invit D3",
+        "Dcol",
+        "Gran-D",
+        "Sany D 800"
       ],
       "category": "Vitamina"
     },
@@ -12870,7 +13662,8 @@
       "genericName": "Colagenase",
       "brands": [
         "Kollagenase",
-        "Iruxol Mono"
+        "Iruxol Mono",
+        "Dbriz Uno"
       ],
       "category": "Dermatológico"
     },
@@ -12884,28 +13677,69 @@
     {
       "genericName": "Permetrina",
       "brands": [
-        "Kwell"
+        "Kwell",
+        "Permenati",
+        "Nedax",
+        "Piolixina",
+        "Kepios",
+        "Clean Hair",
+        "Keltrina",
+        "Piosan",
+        "Piotraty",
+        "Kaodine",
+        "Piodrex",
+        "Piolat",
+        "Ectrin",
+        "Permetrina",
+        "Piolêndia",
+        "Prenix",
+        "Piolex",
+        "Permitrat",
+        "Permetrix",
+        "Piosol",
+        "Piosay",
+        "Piosidim",
+        "Elimin",
+        "Pioletal",
+        "Kbot Madrevita",
+        "Pyotrina",
+        "Permetril",
+        "Pio Secto",
+        "Strips",
+        "Piolell",
+        "Lendrex",
+        "Escabipolan"
       ],
       "category": "Antiparasitário"
     },
     {
       "genericName": "Carfilzomibe",
       "brands": [
-        "Kyprolis"
+        "Kyprolis",
+        "Zofyserve",
+        "Carfhy",
+        "Karfylor",
+        "Carfilzomibe",
+        "Zyxomib"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Fluvastatina",
       "brands": [
-        "LESCOL"
+        "LESCOL",
+        "Fluvastat",
+        "Fluvasten",
+        "Fluvax"
       ],
       "category": "Hipolipemiante"
     },
     {
       "genericName": "Lincomicina",
       "brands": [
-        "LINCOMICINA"
+        "LINCOMICINA",
+        "Lincomiral",
+        "Lincotax"
       ],
       "category": "Antibiótico"
     },
@@ -12926,7 +13760,18 @@
     {
       "genericName": "Benzilpenicilina benzatina",
       "brands": [
-        "LONGACILIN"
+        "LONGACILIN",
+        "Benzetacil",
+        "Furp-Benzilpenicilina Benzatina",
+        "Benzatron",
+        "Ermocilina",
+        "Lqfex Benzilpenicilina Benzatina",
+        "Pencil B",
+        "Benzilpenicilina Benzatina",
+        "Itazil",
+        "Penretard",
+        "Lafepe Benzilpenicilina Benzatina",
+        "Benzatil"
       ],
       "category": "Antibiótico"
     },
@@ -12941,7 +13786,14 @@
       "genericName": "Flumazenil",
       "brands": [
         "Lanexat",
-        "Flumazil"
+        "Flumazil",
+        "Flumazenil (port 344/98 Lista C1)",
+        "Flumazen",
+        "Flumazenil",
+        "Lenazen",
+        "Flunexil",
+        "Fluzantic",
+        "Flumilib"
       ],
       "category": "Outros"
     },
@@ -13000,7 +13852,11 @@
       "genericName": "Limeciclina",
       "brands": [
         "TETRALYSAL 300",
-        "Tetralysal"
+        "Tetralysal",
+        "Rovicid",
+        "Liaclysal",
+        "Limeciclina",
+        "Meciclin"
       ],
       "category": "Antibiótico"
     },
@@ -13021,7 +13877,9 @@
     {
       "genericName": "Olaparibe",
       "brands": [
-        "Lynparza"
+        "Lynparza",
+        "Olaparibe",
+        "Lynparza Comprimidos"
       ],
       "category": "Oncológico"
     },
@@ -13036,7 +13894,8 @@
       "genericName": "Menotropina",
       "brands": [
         "MERIONAL",
-        "Menopur"
+        "Menopur",
+        "Merional Hg"
       ],
       "category": "Hormônio"
     },
@@ -13071,7 +13930,23 @@
     {
       "genericName": "Manitol",
       "brands": [
-        "Manitol 20%"
+        "Manitol 20%",
+        "Solução De Manitol 20%",
+        "Jp Manitol",
+        "Manitol",
+        "Manitol Farmace",
+        "Solução Injetável Manitol 20%",
+        "Endonitol",
+        "Manitol Baxter",
+        "Manitol Beker",
+        "Isofarma - Solução De Manitol",
+        "Manitol Aster",
+        "Portebro",
+        "Fresenitol",
+        "Manitol A 20 % Basa",
+        "Manitol 3%",
+        "Solucao De Manitol Equiplex",
+        "Hypofarma Manitol 20%"
       ],
       "category": "Diurético"
     },
@@ -13143,7 +14018,9 @@
     {
       "genericName": "Tropicamida",
       "brands": [
-        "Mydriacyl"
+        "Mydriacyl",
+        "Tropinom",
+        "Ciclomidrin"
       ],
       "category": "Oftalmológico"
     },
@@ -13158,7 +14035,10 @@
       "genericName": "Vinorelbina",
       "brands": [
         "NAVELBINE",
-        "NORELBIN"
+        "NORELBIN",
+        "Evotabina",
+        "Bitartarato De Vinorelbina",
+        "Neocitec"
       ],
       "category": "Oncológico"
     },
@@ -13166,14 +14046,28 @@
       "genericName": "Neomicina",
       "brands": [
         "NEOMICINA PASTILHA",
-        "NEOMICINA POMADA"
+        "NEOMICINA POMADA",
+        "Tratmic",
+        "Neomicon"
       ],
       "category": "Antibiótico"
     },
     {
       "genericName": "Nifedipino",
       "brands": [
-        "NIFELAT"
+        "NIFELAT",
+        "Oxcord",
+        "Nifedipino",
+        "Normopres",
+        "Nife-Bras",
+        "Furp -nifedipina",
+        "Dilaflux Retard",
+        "Nioxil",
+        "Nifedipress",
+        "Prodopina",
+        "Adalex",
+        "Nifedipina",
+        "Vasicor"
       ],
       "category": "Anti-hipertensivo"
     },
@@ -13222,7 +14116,22 @@
     {
       "genericName": "Nimodipino",
       "brands": [
-        "Nimodipino"
+        "Nimodipino",
+        "Vasodipina",
+        "Nimotop",
+        "Nadipin",
+        "Neuron",
+        "Nimobal",
+        "Nimopax",
+        "Oxigen",
+        "Hynim",
+        "Minopin",
+        "Nimovas",
+        "Noodipina",
+        "Miocardil",
+        "Norton",
+        "Eugerial",
+        "Nimopin"
       ],
       "category": "Anti-hipertensivo"
     },
@@ -13236,7 +14145,11 @@
     {
       "genericName": "Nitrendipino",
       "brands": [
-        "Nitrendipino"
+        "Nitrendipino",
+        "Nitrencord",
+        "Baypress",
+        "Nitrendipina",
+        "Caltren"
       ],
       "category": "Anti-hipertensivo"
     },
@@ -13252,7 +14165,9 @@
       "genericName": "Piracetam",
       "brands": [
         "Nootropil",
-        "Nootron"
+        "Nootron",
+        "Cintilan",
+        "Piracetam"
       ],
       "category": "Outros"
     },
@@ -13276,7 +14191,8 @@
       "genericName": "Ferro",
       "brands": [
         "Novofer",
-        "Novofer Ped"
+        "Novofer Ped",
+        "Perfer"
       ],
       "category": "Suplemento"
     },
@@ -13306,7 +14222,11 @@
     {
       "genericName": "Ocitocina",
       "brands": [
-        "Syntocinon"
+        "Syntocinon",
+        "Naox",
+        "Ocitocina",
+        "Obstecina",
+        "Ocitoc"
       ],
       "category": "Hormônio"
     },
@@ -13315,7 +14235,22 @@
       "brands": [
         "Olmecor",
         "Olmesip",
-        "Olsar"
+        "Olsar",
+        "Olmesartana Medoxomila",
+        "Olmedix",
+        "Olmetec",
+        "Hipoxomil",
+        "Olmegran",
+        "Belcor",
+        "Benicar",
+        "Fluxocor",
+        "Biolme",
+        "Asea",
+        "Osaver",
+        "Olmy",
+        "Olmetrat",
+        "Holmes",
+        "Benicar Odt"
       ],
       "category": "Anti-hipertensivo"
     },
@@ -13336,7 +14271,20 @@
     {
       "genericName": "Triancinolona acetonida",
       "brands": [
-        "Omcilon-A Orabase"
+        "Omcilon-A Orabase",
+        "Opthaac 40",
+        "Acetonida De Triancinolona",
+        "Triancinolona Acetonida",
+        "Mud Oral",
+        "Oncileg-A",
+        "Airclin",
+        "Coliaft",
+        "Theracort 20",
+        "Acsisa",
+        "Triancinolona De Acetonida",
+        "Omcilon A",
+        "Oralsept",
+        "Colujet"
       ],
       "category": "Corticosteroide"
     },
@@ -13358,7 +14306,22 @@
       "genericName": "Orlistate",
       "brands": [
         "Orlibesi",
-        "XENICAL"
+        "XENICAL",
+        "Orlistate",
+        "Siluestat",
+        "Orlibe",
+        "Lipiblock",
+        "Corpore",
+        "Sfinge",
+        "Orlipid",
+        "Xenilipi",
+        "Lipoclin",
+        "Lipoxen",
+        "Tor",
+        "Tat",
+        "Sidelg",
+        "Lystate",
+        "Orlax"
       ],
       "category": "Outros"
     },
@@ -13380,7 +14343,8 @@
       "genericName": "Pefloxacino",
       "brands": [
         "PEFLACIN",
-        "PEFLACIN 2"
+        "PEFLACIN 2",
+        "Floxinon"
       ],
       "category": "Antibiótico"
     },
@@ -13394,7 +14358,10 @@
     {
       "genericName": "Ácido pipemídico",
       "brands": [
-        "PIPRAM"
+        "PIPRAM",
+        "Pipurol",
+        "Elofuran",
+        "Balurol"
       ],
       "category": "Antibiótico"
     },
@@ -13403,7 +14370,14 @@
       "brands": [
         "PRANDIN",
         "Ipaglin",
-        "Posprand"
+        "Posprand",
+        "Repaglinida",
+        "Niglin",
+        "Diaglinida",
+        "Reglinid",
+        "Novonorm",
+        "Repadiab",
+        "Gluconida"
       ],
       "category": "Antidiabético"
     },
@@ -13413,7 +14387,21 @@
         "PREMARIN CREME VAGINAL",
         "PREMARIN DRAGEAS",
         "PREMARIN Injetável",
-        "Premarin"
+        "Premarin",
+        "Estron",
+        "Repogen",
+        "Estrogenil",
+        "Prem",
+        "Estrogenios Conjugados Usp",
+        "Estrinolon",
+        "Menormon Cíclico 5",
+        "Gestrocon",
+        "Menoprin",
+        "Estrogenios Conjugados",
+        "Estroplus",
+        "Estrogex",
+        "Estroliol",
+        "Menotrogen"
       ],
       "category": "Hormônio Feminino"
     },
@@ -13456,7 +14444,8 @@
     {
       "genericName": "Pemetrexede",
       "brands": [
-        "Alimta"
+        "Alimta",
+        "Pemdia"
       ],
       "category": "Oncológico"
     },
@@ -13505,14 +14494,28 @@
     {
       "genericName": "Propiltiouracila",
       "brands": [
-        "Propilracil"
+        "Propilracil",
+        "Propil"
       ],
       "category": "Antitireoidiano"
     },
     {
       "genericName": "Propionato de Clobetasol",
       "brands": [
-        "Propionato de Clobetasol"
+        "Propionato de Clobetasol",
+        "Topirex",
+        "Cortalen C",
+        "Propiosol",
+        "Clob-X",
+        "Therapsor",
+        "Psorizol",
+        "Propionato De Clobetasol 0,5mg/g",
+        "Clobesol",
+        "Psorex",
+        "Psorin",
+        "Dermacare",
+        "Propinato De Clobetasol",
+        "Clobirex"
       ],
       "category": "Corticosteroide"
     },
@@ -13540,7 +14543,13 @@
     {
       "genericName": "Riluzol",
       "brands": [
-        "RILUTEK"
+        "RILUTEK",
+        "Riluzol",
+        "Extensik",
+        "Rilotol",
+        "Zolcris",
+        "Lfm-Riluzol",
+        "Tekzor"
       ],
       "category": "Outros"
     },
@@ -13563,7 +14572,19 @@
     {
       "genericName": "Roxitromicina",
       "brands": [
-        "ROXITROM"
+        "ROXITROM",
+        "Ritroxim",
+        "Roxitram",
+        "Roxina",
+        "Roxitricina",
+        "Roxitron",
+        "Roxitromicina",
+        "Rulid",
+        "Roxipen",
+        "Prodoxina",
+        "Roxtril",
+        "Rokisil",
+        "Rotram"
       ],
       "category": "Antibiótico"
     },
@@ -13571,21 +14592,24 @@
       "genericName": "Ramelteona",
       "brands": [
         "Ramelteona",
-        "Rozerem"
+        "Rozerem",
+        "Rahime"
       ],
       "category": "Hipnótico"
     },
     {
       "genericName": "Ranelato de Estrôncio",
       "brands": [
-        "Ranelato de Estrôncio"
+        "Ranelato de Estrôncio",
+        "Protos"
       ],
       "category": "Osteoporose"
     },
     {
       "genericName": "Luspatercepte",
       "brands": [
-        "Reblozyl"
+        "Reblozyl",
+        "Rojuzda"
       ],
       "category": "Hematopoético"
     },
@@ -13627,7 +14651,13 @@
     {
       "genericName": "Ribavirina",
       "brands": [
-        "VIRAZOLE"
+        "VIRAZOLE",
+        "Rebetol",
+        "Ribavirin",
+        "Ribav",
+        "Copegus",
+        "Ribaviron C",
+        "Ribavirina"
       ],
       "category": "Antiviral"
     },
@@ -13641,7 +14671,9 @@
     {
       "genericName": "Rifamicina",
       "brands": [
-        "Rifan Spray"
+        "Rifan Spray",
+        "Rifamicina",
+        "Rifotrat"
       ],
       "category": "Antibiótico"
     },
@@ -13661,7 +14693,81 @@
         "Neosoro H",
         "RinoSoft S",
         "Rinosoro XT",
-        "Solução de Cloreto de Sódio B.Braun"
+        "Solução de Cloreto de Sódio B.Braun",
+        "Nasojet",
+        "Cloreto De Sódio Beker",
+        "Sorofar",
+        "Isofarma-Solução De Cloreto De Sodio",
+        "Cloreto De Sódio Hypofarma",
+        "Cloreto De Sódio",
+        "Hipertonic 5%",
+        "Snif",
+        "Cloreto De Sódio 0,9%",
+        "Novosoro H",
+        "Rinosoro",
+        "Fluimare",
+        "Solução Fisiológica A 0,9%",
+        "Cloreto De Sódio - Baxter",
+        "Sorine Ssc",
+        "Sinustrat",
+        "Diluente - Solução Salina Fenolada",
+        "Advnasal",
+        "Nasojet 3h",
+        "Conidrin Salina",
+        "Conidrin 3%",
+        "Naclol",
+        "Snif 3%",
+        "Sorine H",
+        "Coristina Soro Nasal",
+        "Unisoro",
+        "Nasofar Ad",
+        "Sonarin",
+        "Core Amp",
+        "Solução Fisiológica",
+        "Solução Fisiológica - Gaspar Viana",
+        "Solução Injetável De Cloreto De Sódio 0,9% Darrow",
+        "Oraice",
+        "Sorum",
+        "Pratsorin",
+        "Sorinan Infantil",
+        "Soroliv Hipertônico",
+        "Soroliv",
+        "Jp Fisiológico",
+        "Coristina Soro Estéril",
+        "Alive",
+        "Cloreto De Sódio Aster",
+        "Cloreto De Sódio 0,9% Basa",
+        "Texon Solução De Cloreto De Sódio 0,9%",
+        "Sinustrat Solução Natural",
+        "Cloreto De Sódio Jp Fisiológico",
+        "Nice",
+        "Salsep",
+        "Pratsorin - H",
+        "Cloreto De Sódio 0,9 % Indufal",
+        "Soronazen",
+        "Cloreto De Sódio 0,9 %",
+        "Solucao Isotonica De Cloreto De Sodio A 0,9%",
+        "Cloreto De Sódio Solução Fisiológica Para Irrigação - Baxter",
+        "Muro 128",
+        "Narix Infantil",
+        "Nasalfree",
+        "Furp-Solução Fisiologica Nasal",
+        "Snouse",
+        "Rinosoft S Solução",
+        "Laqfa - Cloreto De Sódio",
+        "Soriflux Nasal",
+        "Naridrin H",
+        "Snif Sc",
+        "Descodrin",
+        "Maresis Ht",
+        "Fisiosoro Nasal Infantil",
+        "Lafepe Cloreto De Sódio",
+        "Novo Rino -  S",
+        "Sorocris",
+        "Furp - Cloreto De Sodio",
+        "Naridrin Bebê",
+        "Rinosol",
+        "Rinordil"
       ],
       "category": "Outros"
     },
@@ -13669,7 +14775,8 @@
       "genericName": "Flunitrazepam",
       "brands": [
         "Rohypnol",
-        "Rohydorm"
+        "Rohydorm",
+        "Flunipan"
       ],
       "category": "Benzodiazepínico"
     },
@@ -13683,7 +14790,9 @@
     {
       "genericName": "Midostaurina",
       "brands": [
-        "Rydapt"
+        "Rydapt",
+        "Flykato",
+        "Midostaurina"
       ],
       "category": "Oncológico"
     },
@@ -13696,21 +14805,49 @@
         "Secnaxidol",
         "Secnidal",
         "Secnihexal",
-        "Secnizol"
+        "Secnizol",
+        "Secsim",
+        "Unigyn",
+        "Secnidazol",
+        "Secnics",
+        "Decnazol",
+        "Secnidalin",
+        "Sectil",
+        "Secnitrol",
+        "Neodazol",
+        "Tecnid",
+        "Secnitec",
+        "Deprozol",
+        "Secni-Plus",
+        "Secdazol",
+        "Secnimax",
+        "Secnadin",
+        "Nquíase",
+        "Secnal",
+        "Secfar",
+        "Torgyn"
       ],
       "category": "Antiparasitário"
     },
     {
       "genericName": "Sevoflurano",
       "brands": [
-        "SEVORANE"
+        "SEVORANE",
+        "Anesevo",
+        "Sevoness",
+        "Sev",
+        "Voflur",
+        "Sevocris",
+        "Sevoflurano",
+        "Sevoq"
       ],
       "category": "Anestésico"
     },
     {
       "genericName": "Oxacilina",
       "brands": [
-        "STAFICILIN-N"
+        "STAFICILIN-N",
+        "Oxaciclina"
       ],
       "category": "Antibiótico"
     },
@@ -13748,7 +14885,20 @@
         "Sayana",
         "Depo-Provera",
         "Depo-Provera Subcutâneo",
-        "Provera"
+        "Provera",
+        "Acetato De Medroxiprogesterona]",
+        "Demedrox",
+        "Cycrin",
+        "Acetato De Medroxiprogesterona",
+        "Procept",
+        "Medrogest",
+        "Farlutal",
+        "Contracep",
+        "Progerin",
+        "Acetoflux",
+        "Medroxon",
+        "Acemedrox",
+        "Medroxi"
       ],
       "category": "Contraceptivo"
     },
@@ -13764,7 +14914,8 @@
     {
       "genericName": "Nicergolina",
       "brands": [
-        "Sermion"
+        "Sermion",
+        "Sergolina"
       ],
       "category": "Antidemência"
     },
@@ -13799,7 +14950,8 @@
     {
       "genericName": "Drospirenona",
       "brands": [
-        "Slinda"
+        "Slinda",
+        "Ammy"
       ],
       "category": "Contraceptivo"
     },
@@ -13820,7 +14972,8 @@
     {
       "genericName": "Felodipino",
       "brands": [
-        "Splendil"
+        "Splendil",
+        "Felodipino"
       ],
       "category": "Anti-hipertensivo"
     },
@@ -13834,7 +14987,9 @@
     {
       "genericName": "Dasatinibe",
       "brands": [
-        "Sprycel"
+        "Sprycel",
+        "Ladizac",
+        "Dasatinibe"
       ],
       "category": "Oncológico"
     },
@@ -13869,21 +15024,54 @@
     {
       "genericName": "Sugamadex Sódico",
       "brands": [
-        "Sugamadex Sódico"
+        "Sugamadex Sódico",
+        "Myobloq",
+        "Sugadioz",
+        "Sujma",
+        "Suversadex",
+        "Averz",
+        "Lessav",
+        "Dixmabio",
+        "Sug",
+        "Bryony",
+        "Wizex",
+        "Reverso",
+        "Bridion",
+        "Rebrive",
+        "Instaura",
+        "Dexperta",
+        "Sunam"
       ],
       "category": "Outros"
     },
     {
       "genericName": "Sulfato de Glicosamina",
       "brands": [
-        "Sulfato de Glicosamina"
+        "Sulfato de Glicosamina",
+        "Glucoreumin",
+        "Osteoglic",
+        "Sulglic",
+        "Glicolive",
+        "Faximin",
+        "Ortosamin"
       ],
       "category": "Suplemento"
     },
     {
       "genericName": "Sulfato de Neomicina",
       "brands": [
-        "Sulfato de Neomicina"
+        "Sulfato de Neomicina",
+        "Elomicina",
+        "Neomicin",
+        "Neomed",
+        "Cinaderm",
+        "Neodermicina",
+        "Neomina",
+        "Lomicina",
+        "Nemicina",
+        "Pomicina",
+        "Neomicina - Bras",
+        "Neoderme"
       ],
       "category": "Antibiótico"
     },
@@ -13897,14 +15085,34 @@
     {
       "genericName": "Sulfato de Polimixina B",
       "brands": [
-        "Sulfato de Polimixina B"
+        "Sulfato de Polimixina B",
+        "Polixil B",
+        "Polytek-B",
+        "Spox",
+        "Poly B",
+        "Bedfordpoly - B",
+        "Polycid",
+        "Polix"
       ],
       "category": "Antibiótico"
     },
     {
       "genericName": "Sulfato de Vincristina",
       "brands": [
-        "Sulfato de Vincristina"
+        "Sulfato de Vincristina",
+        "Astavinc",
+        "Vincizina Cs",
+        "Cytovinex",
+        "Tecnocris",
+        "Fauldvincri",
+        "Vycris",
+        "Vincristex",
+        "Vinracine",
+        "Vincrifil",
+        "Biocrist",
+        "Vincristita",
+        "Oncovin",
+        "Dabaz"
       ],
       "category": "Oncológico"
     },
@@ -13932,7 +15140,18 @@
     {
       "genericName": "Temozolomida",
       "brands": [
-        "TEMODAL"
+        "TEMODAL",
+        "Temozolomida",
+        "Tedhol Cápsulas",
+        "Melazte",
+        "Temozod",
+        "Temolida Cápsulas",
+        "Telma",
+        "Zabrux",
+        "Moz",
+        "Temolida",
+        "Zaladuz",
+        "Tedhol"
       ],
       "category": "Oncológico"
     },
@@ -13959,7 +15178,11 @@
         "Tetraclin",
         "Tetramed",
         "TETRACICLINA Ariston Pomada Oftalmica",
-        "TETREX"
+        "TETREX",
+        "Tetralup",
+        "Tetraciclisa",
+        "Lfm-Tetraciclina",
+        "Tetraciclina"
       ],
       "category": "Antibiótico"
     },
@@ -14010,7 +15233,9 @@
     {
       "genericName": "Toxóide Tetânico",
       "brands": [
-        "TOXOIDE TETANICO ADSORVIDO"
+        "TOXOIDE TETANICO ADSORVIDO",
+        "Toxóide Tetânico",
+        "Vacina Tétano"
       ],
       "category": "Imunobiológico"
     },
@@ -14067,7 +15292,22 @@
       "genericName": "Tiabendazol",
       "brands": [
         "Thiaben",
-        "Thiabena"
+        "Thiabena",
+        "Tiabiose",
+        "Tiabendazol",
+        "Dazotil",
+        "Tiabenzol",
+        "Emanzol",
+        "Tiavermin",
+        "Panvermin",
+        "Tiapan",
+        "Micosbel",
+        "Tiaplex",
+        "Tiadol",
+        "Foldan",
+        "Thianax",
+        "Benstatin",
+        "Tutiverm"
       ],
       "category": "Antiparasitário"
     },
@@ -14081,7 +15321,16 @@
     {
       "genericName": "Tigeciclina",
       "brands": [
-        "Tygacil"
+        "Tygacil",
+        "Tigeciclina",
+        "Sengecil",
+        "Dugar",
+        "Tyg",
+        "Kalyme",
+        "Tagelynix",
+        "Taumik",
+        "Tyzel",
+        "Hytgê"
       ],
       "category": "Antibiótico",
       "rxcui": "384455"
@@ -14089,7 +15338,10 @@
     {
       "genericName": "Tiocolchicosídeo",
       "brands": [
-        "Tiocolchicosídeo"
+        "Tiocolchicosídeo",
+        "Coltrax Inj",
+        "Coltrax",
+        "Muscoril"
       ],
       "category": "Relaxante Muscular"
     },
@@ -14153,7 +15405,14 @@
     {
       "genericName": "Ureia",
       "brands": [
-        "Ureadin"
+        "Ureadin",
+        "Hidrapel Plus",
+        "Ureia",
+        "Nutraplus 20",
+        "Ureativ 20",
+        "Nutraplus",
+        "Emoderm",
+        "Ureadin 10"
       ],
       "category": "Dermatológico"
     },
@@ -14173,7 +15432,14 @@
         "ETOPOSIDO",
         "ETOPOSIDO Injetável",
         "ETOPUL",
-        "Evoposdo"
+        "Evoposdo",
+        "Etoposídeo",
+        "Etosin",
+        "Epósido",
+        "Tevaetopo",
+        "Eunades Cs",
+        "Leposide",
+        "Oncosídeo"
       ],
       "category": "Oncológico"
     },
@@ -14181,7 +15447,8 @@
       "genericName": "Nelfinavir",
       "brands": [
         "VIRACEPT",
-        "VIRACEPT PÓ ORAL"
+        "VIRACEPT PÓ ORAL",
+        "Nelvix"
       ],
       "category": "Antirretroviral"
     },
@@ -14195,7 +15462,8 @@
     {
       "genericName": "Teniposídeo",
       "brands": [
-        "VUMON"
+        "VUMON",
+        "Neoposídeo"
       ],
       "category": "Oncológico"
     },
@@ -14216,7 +15484,10 @@
     {
       "genericName": "Brometo de vecurônio",
       "brands": [
-        "Vecuron"
+        "Vecuron",
+        "Norcuron",
+        "Vencurox",
+        "Verônio"
       ],
       "category": "Relaxante Muscular"
     },
@@ -14251,21 +15522,48 @@
     {
       "genericName": "Tretinoína",
       "brands": [
-        "Vesanoid"
+        "Vesanoid",
+        "Vitanol-A",
+        "Retinova",
+        "Retin - A",
+        "Lumivit",
+        "Suavicid One",
+        "Retacnyl",
+        "Tretinoína"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Azacitidina",
       "brands": [
-        "Vidaza"
+        "Vidaza",
+        "Winduza",
+        "Azzure",
+        "Azacitidina",
+        "Xpreza",
+        "Azmid",
+        "Kadiz",
+        "Azilys",
+        "Azla"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Didanosina",
       "brands": [
-        "Videx EC"
+        "Videx EC",
+        "Lifal -didanosina",
+        "Lafepe-Didanosina",
+        "Didaxin",
+        "Ivb Didanosina",
+        "Didanosina",
+        "Didanox",
+        "Danosix",
+        "Lfm Didanosina",
+        "Didosina",
+        "Far Manguinhos Didanosina",
+        "Univiral",
+        "Didavax"
       ],
       "category": "Antirretroviral"
     },
@@ -14314,7 +15612,11 @@
     {
       "genericName": "Enzalutamida",
       "brands": [
-        "Xtandi"
+        "Xtandi",
+        "Enzalutamida",
+        "Zayon",
+        "Enlutoza",
+        "Nindev"
       ],
       "category": "Oncológico"
     },
@@ -14356,7 +15658,9 @@
     {
       "genericName": "Paricalcitol",
       "brands": [
-        "Zemplar"
+        "Zemplar",
+        "Paricalcitol",
+        "Syletyv"
       ],
       "category": "Vitamina"
     },
@@ -14393,7 +15697,10 @@
       "brands": [
         "Zymar",
         "TEQUIN",
-        "Zymar XD"
+        "Zymar XD",
+        "Orbiflox",
+        "Gatcin",
+        "Gatifloxacino"
       ],
       "category": "Oftalmológico"
     },
@@ -14407,7 +15714,11 @@
     {
       "genericName": "Ácido Fusídico",
       "brands": [
-        "Ácido Fusídico"
+        "Ácido Fusídico",
+        "Verumil",
+        "Veruf",
+        "Fusitop",
+        "Verutex"
       ],
       "category": "Antibiótico"
     },
@@ -14455,7 +15766,81 @@
       "genericName": "Ácido Ascórbico",
       "brands": [
         "Energil C",
-        "Energrip C"
+        "Energrip C",
+        "Viter C",
+        "Redoxon",
+        "Ceglen",
+        "Cepluvitin",
+        "Cewin",
+        "Vit C",
+        "Coristina Vitamina C",
+        "Vitamina C Top Life",
+        "Citrobion C",
+        "Sun C",
+        "Chewable Acerola C",
+        "Citroplex",
+        "Ácido Ascórbico Hypofarma",
+        "Vitergyl C",
+        "Vitacin",
+        "Lima C",
+        "Vitamina C  Amazon Ervas",
+        "Ceforte",
+        "Vitamina C Sb",
+        "Cenevit",
+        "Vitamina C Injetável",
+        "Acido Ascorbico",
+        "Aceína",
+        "Vitamina C Granado",
+        "Vivagil C",
+        "Acerogrip C",
+        "Cevita",
+        "Bio-C",
+        "Suplevit C Prevent",
+        "Efervit C",
+        "Citrovit",
+        "Biovita C",
+        "Vitasantisa C",
+        "Nature Made Vitamina C 1000 G",
+        "Cetivit",
+        "Vitariston C",
+        "Acerolita",
+        "Vitamina C",
+        "Lqfex Ácido Ascórbico",
+        "Hyvit C",
+        "Fdc Vitamin C Film Coated",
+        "Additiva Vitamina C",
+        "Vitaminword",
+        "Vitamina C Vit-Gold",
+        "Vitamin C-2000 Mg",
+        "Vitaone C",
+        "Cevit",
+        "Cetard",
+        "Ultra Citro C",
+        "Vagivit",
+        "Santisavit C",
+        "Ceplus",
+        "Vitacetil",
+        "Vitamicê",
+        "C-Vitam",
+        "Bucarvit C",
+        "Optimum Nutrition",
+        "Fonto-Vit C",
+        "Refort C",
+        "Vitaxon C",
+        "Cepon",
+        "Aceviton",
+        "Conthenc",
+        "Dr Theiss C Vita",
+        "Acerolup C",
+        "Vagi C",
+        "Laqfa - Vitamina C",
+        "Lafepe Vitamina C",
+        "Vitamina C Mariol",
+        "Vitesse",
+        "Optimum Nutrition Vitamin C",
+        "Vitamina C Natural Wealth",
+        "Caas - C",
+        "Gnc Vitamin C 500"
       ],
       "category": "Vitamina"
     },
@@ -14529,7 +15914,8 @@
     {
       "genericName": "Vitamina A",
       "brands": [
-        "AROVIT"
+        "AROVIT",
+        "Vitavit"
       ],
       "category": "Vitamina"
     },
@@ -14606,7 +15992,39 @@
     {
       "genericName": "Aminofilina",
       "brands": [
-        "Asmapen"
+        "Asmapen",
+        "Aminofilina",
+        "Aminofilon",
+        "Minoton",
+        "Aminotrat",
+        "Anofilin",
+        "Aminofil",
+        "Laqfa - Aminofilina",
+        "Lafepe - Aminofilina",
+        "Aminotil",
+        "Asmafem",
+        "Aminoima",
+        "Asmoquinol(aminofilina)",
+        "Lfm - Aminofilina",
+        "Aminogel",
+        "Aminoliv",
+        "Lqfex- Aminofilina",
+        "Funed - Aminofilina",
+        "Asmodrin",
+        "Asmafin",
+        "Aminocris",
+        "Furp-Aminofilina",
+        "Asmofilin",
+        "Unifilin",
+        "Aminolex",
+        "Resminoliv",
+        "Nuplam - Aminofilina",
+        "Hyfilina",
+        "Aminofarma",
+        "Aminosantisa",
+        "Minofil",
+        "Aminofinil",
+        "Pumodilat"
       ],
       "category": "Broncodilatador"
     },
@@ -14622,14 +16040,51 @@
       "brands": [
         "BENZAC AC",
         "BENZAC AC WASH 5",
-        "BENZAC WASH"
+        "BENZAC WASH",
+        "Peroxiben",
+        "Acnase Gel",
+        "Careclean"
       ],
       "category": "Dermatológico"
     },
     {
       "genericName": "Benzoato de benzila",
       "brands": [
-        "Benzin"
+        "Benzin",
+        "Sarnodex",
+        "Bencapil",
+        "Sarnezan",
+        "Benzoax",
+        "Miticoçan",
+        "Benzoato De Benzila",
+        "Micozan",
+        "Zilaben",
+        "Pruriderm",
+        "Scabenzil",
+        "Benzo-Bras",
+        "Benzolom",
+        "Benzocid",
+        "Benzoben",
+        "Scabios",
+        "Escab-Ifal",
+        "Sanasar",
+        "Sarnerico",
+        "Benzoderm",
+        "Benzotisan",
+        "Benzoeskim",
+        "Acarsan",
+        "Lafepe - Benzoato De Benzila",
+        "Ped-Benzil",
+        "Sarnizila",
+        "Ntf Benzoato",
+        "Sarnilab",
+        "Iquego-Benzoato De Benzila",
+        "Pruridol",
+        "Parenzila",
+        "Benzibel",
+        "Benzolato",
+        "Parasimed",
+        "Funed - Benzoato De Benzila"
       ],
       "category": "Antiparasitário"
     },
@@ -14664,7 +16119,22 @@
         "Glicose Hypofarma",
         "SOLUÇÃO DE GLICOSE 25%",
         "SOLUÇÃO DE GLICOSE 5%",
-        "SOLUÇÃO DE GLICOSE 50%"
+        "SOLUÇÃO DE GLICOSE 50%",
+        "Solução De Glicose",
+        "Farmace-Glicose 5% Solução Isotonica",
+        "Glicose",
+        "Solução De Glicose B. Braun",
+        "Isofarma - Solução De Glicose",
+        "Glicose Beker",
+        "Jp Glicose",
+        "Glicose Halex Istar",
+        "Solucao De Glicose A 5% Isotonica",
+        "Furp - Glicose",
+        "Lqfex Glicose 25%",
+        "Solução Glicosada Madrevita",
+        "Isofarma - Soluções  Glicose 25%",
+        "Glicose 5%",
+        "Glicose 10% Darrow"
       ],
       "category": "Outros"
     },
@@ -14679,7 +16149,9 @@
       "genericName": "Tiamina",
       "brands": [
         "Benerva",
-        "THIAMINOSE"
+        "THIAMINOSE",
+        "Biostress",
+        "Vitaminer S"
       ],
       "category": "Vitamina"
     },
@@ -14693,7 +16165,8 @@
     {
       "genericName": "Betaistina",
       "brands": [
-        "Betaserc"
+        "Betaserc",
+        "Dicloridrato De Betaistina"
       ],
       "category": "Outros"
     },
@@ -14726,7 +16199,10 @@
     {
       "genericName": "Lisado Bacteriano",
       "brands": [
-        "Broncho-Vaxom"
+        "Broncho-Vaxom",
+        "Paxoral",
+        "Extralerg",
+        "Estimoral"
       ],
       "category": "Imunobiológico"
     },
@@ -14754,14 +16230,31 @@
     {
       "genericName": "Cefalotina Sódica",
       "brands": [
-        "Cefalotina Sódica"
+        "Cefalotina Sódica",
+        "Cefariston",
+        "Cefalotil",
+        "Furp-Cefalotina Sodica",
+        "Falotin",
+        "Ceflen",
+        "Zenax",
+        "Kefalomax",
+        "Cefalotina",
+        "Cefalosol",
+        "Cefaxitin"
       ],
       "category": "Antibiótico"
     },
     {
       "genericName": "Cefoxitina Sódica",
       "brands": [
-        "Cefoxitina Sódica"
+        "Cefoxitina Sódica",
+        "Cefton",
+        "Cefoxin",
+        "Cefox",
+        "Gamacef",
+        "Neo Cefox",
+        "Kefox",
+        "Mefoxin"
       ],
       "category": "Antibiótico"
     },
@@ -14796,7 +16289,33 @@
     {
       "genericName": "Cinarizina",
       "brands": [
-        "Cinarizina"
+        "Cinarizina",
+        "Fluxon",
+        "Cinalen Retard",
+        "Labigeron",
+        "Medgeron",
+        "Cinafar",
+        "Nerizina",
+        "Securizina",
+        "Cinarix",
+        "Cinazin",
+        "Vertigeron",
+        "Cinaran",
+        "Vertirizym",
+        "Civertim",
+        "Laberitin",
+        "Cinarin",
+        "Verzum",
+        "Ductogeron",
+        "Vessel",
+        "Cinarina",
+        "Lupegeron",
+        "Antigeron",
+        "Cinazon",
+        "Cronogeron",
+        "Cinarite",
+        "Vasocinar",
+        "Stugeron"
       ],
       "category": "Anti-histamínico"
     },
@@ -14811,7 +16330,13 @@
     {
       "genericName": "Clonixinato de Lisina",
       "brands": [
-        "Clonixinato de Lisina"
+        "Clonixinato de Lisina",
+        "Meva",
+        "Dolamin",
+        "Firac",
+        "Ciclalgin",
+        "Chemodor",
+        "Clonix"
       ],
       "category": "Anti-inflamatório (AINE)"
     },
@@ -14825,14 +16350,21 @@
     {
       "genericName": "Cloridrato de Benazepril",
       "brands": [
-        "Cloridrato de Benazepril"
+        "Cloridrato de Benazepril",
+        "Bhena",
+        "Lotensin"
       ],
       "category": "Anti-hipertensivo"
     },
     {
       "genericName": "Cloridrato de Bupivacaína",
       "brands": [
-        "Cloridrato de Bupivacaína"
+        "Cloridrato de Bupivacaína",
+        "Bupican",
+        "Longacaina",
+        "Marcaina",
+        "Bupstesic",
+        "Dorcaína"
       ],
       "category": "Anestésico"
     },
@@ -14846,7 +16378,11 @@
     {
       "genericName": "Cloridrato de Cinacalcete",
       "brands": [
-        "Cloridrato de Cinacalcete"
+        "Cloridrato de Cinacalcete",
+        "Missort",
+        "Mimpara",
+        "Calt",
+        "Paraticet"
       ],
       "category": "Outros"
     },
@@ -14860,119 +16396,323 @@
     {
       "genericName": "Cloridrato de Dobutamina",
       "brands": [
-        "Cloridrato de Dobutamina"
+        "Cloridrato de Dobutamina",
+        "Dobutrex",
+        "Dobutabbott",
+        "Dobutal",
+        "Dobutaflex",
+        "Neobutamina",
+        "Dobutamina",
+        "Dobutariston",
+        "Dobutanil",
+        "Dobu",
+        "Dobine Tm",
+        "Dobtan"
       ],
       "category": "Cardiovascular"
     },
     {
       "genericName": "Cloridrato de Dopamina",
       "brands": [
-        "Cloridrato de Dopamina"
+        "Cloridrato de Dopamina",
+        "Dopamol",
+        "Revivan",
+        "Dopatil",
+        "Constriction",
+        "Teudom",
+        "Doplafex",
+        "Inotropisa",
+        "Dopimex",
+        "Dopacris",
+        "Dopabane",
+        "Dopamina"
       ],
       "category": "Cardiovascular"
     },
     {
       "genericName": "Cloridrato de Epirrubicina",
       "brands": [
-        "Cloridrato de Epirrubicina"
+        "Cloridrato de Epirrubicina",
+        "Farmorubicina",
+        "Tecnomax",
+        "Brecila",
+        "Farmorubicina Rd",
+        "Rubina",
+        "Nuovodox"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Cloridrato de Fingolimode",
       "brands": [
-        "Cloridrato de Fingolimode"
+        "Cloridrato de Fingolimode",
+        "Gilenya"
       ],
       "category": "Imunossupressor"
     },
     {
       "genericName": "Cloridrato de Gencitabina",
       "brands": [
-        "Cloridrato de Gencitabina"
+        "Cloridrato de Gencitabina",
+        "Gcib",
+        "Zybina",
+        "Emtaz",
+        "Genabyx",
+        "Evozar",
+        "Pamigen",
+        "Gemzar",
+        "Gemcit",
+        "Mylzar",
+        "Gemcired",
+        "Genlibbs",
+        "Gencix",
+        "Gemcilib",
+        "Hetgem"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Cloridrato de Irinotecano",
       "brands": [
-        "Cloridrato de Irinotecano"
+        "Cloridrato de Irinotecano",
+        "Camptosar",
+        "Ítec",
+        "Evoterin",
+        "Dosatecan",
+        "Biotecan",
+        "Irinolibbs",
+        "Irimac"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Cloridrato de Lercanidipino",
       "brands": [
-        "Cloridrato de Lercanidipino"
+        "Cloridrato de Lercanidipino",
+        "Zanidip",
+        "Previpress",
+        "Lercan"
       ],
       "category": "Anti-hipertensivo"
     },
     {
       "genericName": "Cloridrato de Lidocaína",
       "brands": [
-        "Cloridrato de Lidocaína"
+        "Cloridrato de Lidocaína",
+        "Xylestesin Sem Vasoconstritor",
+        "Lidogel",
+        "Xylid",
+        "Xylocaina 2% Sem Vaso Constritor",
+        "Sensinil Tm",
+        "Lidocabbot",
+        "Lidopass",
+        "Lidial",
+        "Lidol",
+        "Lidostesim Sv",
+        "Lidoston",
+        "Hypocaína Hyperbárica",
+        "Lqfex Cloridrato De Lidocaina",
+        "Nopasure"
       ],
       "category": "Anestésico"
     },
     {
       "genericName": "Cloridrato de Lincomicina",
       "brands": [
-        "Cloridrato de Lincomicina"
+        "Cloridrato de Lincomicina",
+        "Lincovax",
+        "Neo Linco",
+        "Frademicina",
+        "Linatron",
+        "Lincomisan",
+        "Lincoflan",
+        "Farmicina",
+        "Hylinc",
+        "Lincostar",
+        "Lincocris",
+        "Lincomin"
       ],
       "category": "Antibiótico"
     },
     {
       "genericName": "Cloridrato de Mepivacaína",
       "brands": [
-        "Cloridrato de Mepivacaína"
+        "Cloridrato de Mepivacaína",
+        "Mepivalem 3 % Sv",
+        "Mepicain 3%",
+        "Mepisv",
+        "Mepivacaina 3%",
+        "Scandicaine 3%"
       ],
       "category": "Anestésico"
     },
     {
       "genericName": "Cloridrato de Naratriptana",
       "brands": [
-        "Cloridrato de Naratriptana"
+        "Cloridrato de Naratriptana",
+        "Narcef",
+        "Naramig",
+        "Naranety",
+        "Naratrin",
+        "Naratano"
       ],
       "category": "Antimigranoso"
     },
     {
       "genericName": "Cloridrato de Petidina",
       "brands": [
-        "Cloridrato de Petidina"
+        "Cloridrato de Petidina",
+        "Dolantina",
+        "Petinan",
+        "Cloridrato De Petidina (port. 344/98 - Lista A1)",
+        "Dolosal",
+        "Dornot"
       ],
       "category": "Analgésico Opioide"
     },
     {
       "genericName": "Cloridrato de Pioglitazona",
       "brands": [
-        "Cloridrato de Pioglitazona"
+        "Cloridrato de Pioglitazona",
+        "Aglitil",
+        "Diaglits",
+        "Glitasolin",
+        "Pioglizon",
+        "Gliactis",
+        "Piotaz",
+        "Doble",
+        "Glicopio",
+        "Piomi",
+        "Pioglit",
+        "Actos",
+        "Stanglit"
       ],
       "category": "Antidiabético"
     },
     {
       "genericName": "Cloridrato de Ranitidina",
       "brands": [
-        "Cloridrato de Ranitidina"
+        "Cloridrato de Ranitidina",
+        "Antak",
+        "Ultidin",
+        "Ulcerocin",
+        "Lfm- Ranitidina",
+        "Neosac",
+        "Ranidine",
+        "Label Gotas",
+        "Tekadin",
+        "Nititom",
+        "Antidin",
+        "Ranitimor",
+        "Label",
+        "Ranitinol",
+        "Ranimax",
+        "Ranitheo",
+        "Raniblok",
+        "Ranium",
+        "Ranitak",
+        "Ranitil",
+        "Lontac",
+        "Ranitidina",
+        "Ranidin",
+        "Ranizol",
+        "Ranifabra",
+        "Ulceridina",
+        "Ranitidil",
+        "Raniclor",
+        "Ranition",
+        "Ulcoren",
+        "Pep-Rani",
+        "Antagon",
+        "Ranidolim",
+        "Gastak",
+        "Zadine",
+        "Tazepin",
+        "Rhanitak",
+        "Ranitzen",
+        "Raniflex",
+        "Aziliv",
+        "Ranitina",
+        "Gastrat",
+        "Prevulcer",
+        "Antrox",
+        "Urak",
+        "Ulcerodine",
+        "Rabiodina",
+        "Ulceran",
+        "Peptak",
+        "Hynulin",
+        "Ranytisan",
+        "Ranitin",
+        "Ranitan",
+        "Radan",
+        "Ranicel",
+        "Far-Manguinhos Ranitidina"
       ],
       "category": "Gastroprotetor"
     },
     {
       "genericName": "Cloridrato de Ropivacaína",
       "brands": [
-        "Cloridrato de Ropivacaína"
+        "Cloridrato de Ropivacaína",
+        "Opivac",
+        "Naropin",
+        "Anesyn",
+        "Pigesic"
       ],
       "category": "Anestésico"
     },
     {
       "genericName": "Cloridrato de Tetraciclina",
       "brands": [
-        "Cloridrato de Tetraciclina"
+        "Cloridrato de Tetraciclina",
+        "Farmanguinhos-Tetraciclina",
+        "Tetragel",
+        "Multigram",
+        "Aurecilina",
+        "Tetraclin",
+        "Tetracaps",
+        "Furp - Tetraciclina",
+        "Tetramicin",
+        "Tetramax",
+        "Xilofen",
+        "Gino - Ricin",
+        "Tetraplex",
+        "Tetraben",
+        "Tetraciclina",
+        "Ofite Plus",
+        "Cinatrex",
+        "Ltf - Tetraciclina",
+        "Tetracina",
+        "Tetracilil",
+        "Parenzyme Tetraciclina",
+        "Bucaciclina",
+        "Uni Tetra",
+        "Combitrex",
+        "Lasatrex"
       ],
       "category": "Antibiótico"
     },
     {
       "genericName": "Cloridrato de Tiamina",
       "brands": [
-        "Cloridrato de Tiamina"
+        "Cloridrato de Tiamina",
+        "Elixir Santa Clara",
+        "Vitamina B1 Neo Química",
+        "Beum",
+        "Hipovit B",
+        "Nerven",
+        "Nervamin",
+        "Fonti B1",
+        "Vitaum",
+        "Benerva",
+        "Vitamina B1",
+        "Acesyl",
+        "Bêviter",
+        "Beneum",
+        "Salsatrêsquinas",
+        "Neurivit",
+        "Naévia"
       ],
       "category": "Vitamina"
     },
@@ -14986,7 +16726,9 @@
     {
       "genericName": "Pancreatina",
       "brands": [
-        "Creon"
+        "Creon",
+        "Suprenz",
+        "Trienzin"
       ],
       "category": "Suplemento"
     },
@@ -15035,7 +16777,11 @@
     {
       "genericName": "Deferasirox",
       "brands": [
-        "Exjade"
+        "Exjade",
+        "Ezafer",
+        "Deferasirox",
+        "Syderotelos",
+        "Desairon"
       ],
       "category": "Hematopoético"
     },
@@ -15084,7 +16830,8 @@
     {
       "genericName": "AMIFOSTINA",
       "brands": [
-        "ETHYOL"
+        "ETHYOL",
+        "Citostina"
       ],
       "category": "Oncológico"
     },
@@ -15136,7 +16883,29 @@
       "brands": [
         "FERROTRAT 500",
         "FURP - Sulfato Ferroso",
-        "Farmanguinhos Sulfato Ferroso"
+        "Farmanguinhos Sulfato Ferroso",
+        "Sulfato Ferroso",
+        "Hematofer",
+        "Biofer",
+        "Nesh Ferro",
+        "Ferrotron",
+        "Lomfer",
+        "Cimefer",
+        "Far-Manguinhos Sulfato Ferroso",
+        "Ferromax",
+        "Salonfer",
+        "Tratfer",
+        "Ironfer",
+        "Lfm - Sulfato Ferroso",
+        "Prati-Donaduzzi Sulfato Ferroso",
+        "Ferronil",
+        "Lifal - Sulfato Ferroso",
+        "Perfer",
+        "Sulfaq F",
+        "Sulfato Ferroso Phytolab",
+        "Ferromil",
+        "Sulfergel",
+        "Nuplam - Sulfato Ferroso"
       ],
       "category": "Suplemento"
     },
@@ -15150,14 +16919,21 @@
     {
       "genericName": "Propionato de Fluticasona",
       "brands": [
-        "FLUTINOL"
+        "FLUTINOL",
+        "Fluticaps",
+        "Flutivate",
+        "Flixotide",
+        "Flixonase",
+        "Flutican",
+        "Plurair"
       ],
       "category": "Corticosteroide"
     },
     {
       "genericName": "Estreptomicina",
       "brands": [
-        "FURP-estreptomicina"
+        "FURP-estreptomicina",
+        "Sulfato De Estreptomicina"
       ],
       "category": "Antibiótico"
     },
@@ -15171,14 +16947,16 @@
     {
       "genericName": "Deferiprona",
       "brands": [
-        "Ferriprox"
+        "Ferriprox",
+        "Ferriprox Bd"
       ],
       "category": "Hematopoético"
     },
     {
       "genericName": "Diosmina",
       "brands": [
-        "Flebodia"
+        "Flebodia",
+        "Roydass"
       ],
       "category": "Cardiovascular"
     },
@@ -15250,7 +17028,11 @@
       "genericName": "Fator VIII",
       "brands": [
         "HAEMATE P",
-        "Hemofil"
+        "Hemofil",
+        "Fator  Viii De Coagulação",
+        "Fator Viii",
+        "Fator Viii Recombinante",
+        "Lipsa"
       ],
       "category": "Hematopoético"
     },
@@ -15278,7 +17060,10 @@
     {
       "genericName": "Imunoglobulina Antitetânica",
       "brands": [
-        "IMUNOGLOBULINA ANTITETÂNICA"
+        "IMUNOGLOBULINA ANTITETÂNICA",
+        "Gama Anti-Tetano Grifols",
+        "Soro Antitetânico",
+        "Tetanobulin"
       ],
       "category": "Imunobiológico"
     },
@@ -15313,7 +17098,20 @@
     {
       "genericName": "Iodeto de potássio",
       "brands": [
-        "IODETO DE POTÁSSIO"
+        "IODETO DE POTÁSSIO",
+        "Broncofisin",
+        "Efoexi",
+        "Iodemax",
+        "Xarope Neo",
+        "Xarope Santo Antonio",
+        "Laqfa - Iodeto De Potássio",
+        "Ioden",
+        "Iodetox",
+        "Tossetrat",
+        "Iodum Nutriessence",
+        "Killtosse",
+        "Broncofedrin",
+        "Iodetoss"
       ],
       "category": "Suplemento"
     },
@@ -15334,7 +17132,8 @@
     {
       "genericName": "Eplerenona",
       "brands": [
-        "Inspra"
+        "Inspra",
+        "Zimif"
       ],
       "category": "Diurético"
     },
@@ -15369,7 +17168,9 @@
     {
       "genericName": "Citrato de potássio",
       "brands": [
-        "Litocit"
+        "Litocit",
+        "Acalka",
+        "Citrolit"
       ],
       "category": "Urológico"
     },
@@ -15391,21 +17192,27 @@
     {
       "genericName": "Mitomicina",
       "brands": [
-        "MITOCIN"
+        "MITOCIN",
+        "Fauldmito"
       ],
       "category": "Oncológico"
     },
     {
       "genericName": "Bifonazol",
       "brands": [
-        "MYCOSPOR"
+        "MYCOSPOR",
+        "Fonatom"
       ],
       "category": "Antifúngico"
     },
     {
       "genericName": "Cromoglicato dissódico",
       "brands": [
-        "Maxicrom 2% e 4%"
+        "Maxicrom 2% e 4%",
+        "Cromoglicato Dissódico",
+        "Rilan",
+        "Visacrom",
+        "Maxicrom"
       ],
       "category": "Oftalmológico"
     },
@@ -15419,7 +17226,8 @@
     {
       "genericName": "Mesilato de desferroxamina",
       "brands": [
-        "Mesilato de Desferroxamina"
+        "Mesilato de Desferroxamina",
+        "Desferal"
       ],
       "category": "Outros"
     },
@@ -15440,7 +17248,11 @@
     {
       "genericName": "Metilsulfato de neostigmina",
       "brands": [
-        "Metilsulfato de Neostigmina"
+        "Metilsulfato de Neostigmina",
+        "Neosthy",
+        "Normastig",
+        "Prostigmine",
+        "Neostigmin"
       ],
       "category": "Outros"
     },
@@ -15468,7 +17280,22 @@
     {
       "genericName": "Dropropizina",
       "brands": [
-        "Neotoss"
+        "Neotoss",
+        "Ziptuss",
+        "Dropropizina",
+        "Vibral",
+        "Dopropizina",
+        "Vibrazin",
+        "Tussaveto",
+        "Droptoss",
+        "Coftoss",
+        "Flextoss",
+        "Tosflu",
+        "Eritos",
+        "Gotas Binelli",
+        "Atossion",
+        "Notuss Tss",
+        "Ecos"
       ],
       "category": "Antitussígeno"
     },
@@ -15490,7 +17317,15 @@
     {
       "genericName": "Flurbiprofeno",
       "brands": [
-        "Ocufen"
+        "Ocufen",
+        "Stopain",
+        "Strepsils",
+        "Flurbiprofeno",
+        "Beneflamtabs",
+        "Targus Lat",
+        "Genoprofen",
+        "Targus",
+        "Sabivarnex"
       ],
       "category": "Anti-inflamatório (AINE)"
     },
@@ -15505,21 +17340,44 @@
       "genericName": "Carmelose Sódica",
       "brands": [
         "Optive",
-        "Optive UD"
+        "Optive UD",
+        "Lacrifilm",
+        "Acu Fresh",
+        "Salivan",
+        "Cellufresh",
+        "Fresh Tears",
+        "Neo Fresh",
+        "Dews",
+        "Tearfilm",
+        "Liris",
+        "Lagrimoura",
+        "Plenigell",
+        "Ecofilm",
+        "Optolubri",
+        "Medolhos",
+        "Lacrilax"
       ],
       "category": "Oftalmológico"
     },
     {
       "genericName": "Cloridrato de xilometazolina",
       "brands": [
-        "Otrivina"
+        "Otrivina",
+        "Orlaxyl"
       ],
       "category": "Outros"
     },
     {
       "genericName": "Oxacilina Sódica",
       "brands": [
-        "Oxacilina Sódica"
+        "Oxacilina Sódica",
+        "Oxanon",
+        "Oxacilil",
+        "Roxacilin",
+        "Oxacil",
+        "Bactocilin",
+        "Teutocilin",
+        "Staficilin-N"
       ],
       "category": "Antibiótico"
     },
@@ -15533,7 +17391,8 @@
     {
       "genericName": "Penicilina G Benzatina",
       "brands": [
-        "PENICILINA G BENZATINA"
+        "PENICILINA G BENZATINA",
+        "Biozatin"
       ],
       "category": "Antibiótico"
     },
@@ -15554,7 +17413,14 @@
     {
       "genericName": "Pravastatina Sódica",
       "brands": [
-        "PRAVACOL"
+        "PRAVACOL",
+        "Pravastatina Sodica",
+        "Colevacol",
+        "Vastalia",
+        "Hipovastin",
+        "Distin",
+        "Lfm -pravastatina",
+        "Pravatrox"
       ],
       "category": "Hipolipemiante"
     },
@@ -15586,7 +17452,19 @@
         "TRENTAL",
         "TRENTAL 600",
         "TRENTAL Solução Injetável",
-        "TRENTAL VERT"
+        "TRENTAL VERT",
+        "Pentoxifilina",
+        "Pentox",
+        "Arteron",
+        "Trentafilina",
+        "Trentofil",
+        "Vascer",
+        "Perental",
+        "Pentoxibal",
+        "Pentoxin",
+        "Pentalox",
+        "Peripan 400 Depotabs",
+        "Pentrat"
       ],
       "category": "Cardiovascular"
     },
@@ -15600,14 +17478,23 @@
     {
       "genericName": "Milrinona",
       "brands": [
-        "Primacor"
+        "Primacor",
+        "Lactato De Milrinona"
       ],
       "category": "Cardiovascular"
     },
     {
       "genericName": "Promestrieno",
       "brands": [
-        "Promestrieno"
+        "Promestrieno",
+        "Colpotrofine",
+        "Avestria",
+        "Promestrin",
+        "Eutrofic",
+        "Coltrieno",
+        "Antrofi",
+        "Promim",
+        "Colpofem"
       ],
       "category": "Hormônio Feminino"
     },
@@ -15649,7 +17536,12 @@
     {
       "genericName": "Rifamicina SV Sódica",
       "brands": [
-        "Rifamicina SV Sódica"
+        "Rifamicina SV Sódica",
+        "Rifan Spray",
+        "Rifamicina",
+        "Rifasan",
+        "Arrif",
+        "Rifocina Spray"
       ],
       "category": "Antibiótico"
     },
@@ -15677,14 +17569,25 @@
     {
       "genericName": "Estreptoquinase",
       "brands": [
-        "STREPTASE"
+        "STREPTASE",
+        "Streptosilab",
+        "Strek",
+        "Unitinase",
+        "Streptokin",
+        "Streptonase",
+        "Solustrep"
       ],
       "category": "Cardiovascular"
     },
     {
       "genericName": "Sulfato de Quinina",
       "brands": [
-        "SULFATO QUININA FARMOQUIMICA 500 mg."
+        "SULFATO QUININA FARMOQUIMICA 500 mg.",
+        "Ivb- Sulfato De Quinina",
+        "Quinina",
+        "Quinina - Ems",
+        "Plasquinin",
+        "Lqfex - Sulfato De Quinina"
       ],
       "category": "Antiparasitário"
     },
@@ -15735,7 +17638,11 @@
     {
       "genericName": "Succinato de Sumatriptana",
       "brands": [
-        "Succinato de Sumatriptana"
+        "Succinato de Sumatriptana",
+        "Sumax",
+        "Imigran",
+        "Sutriptan",
+        "Succinato De Sumatriptano"
       ],
       "category": "Antimigranoso"
     },
@@ -15749,7 +17656,18 @@
     {
       "genericName": "Sulfadiazina de Prata",
       "brands": [
-        "Sulfadiazina de Prata"
+        "Sulfadiazina de Prata",
+        "Dermazine",
+        "Silglós",
+        "Sulph",
+        "Ataderm",
+        "Vitadiazin",
+        "Sulfaderm",
+        "Aziprata",
+        "Agezag",
+        "Sulfadiazina Argentica",
+        "Pratazine",
+        "Alividerm"
       ],
       "category": "Antibiótico"
     },
@@ -15763,7 +17681,21 @@
     {
       "genericName": "Citrato de Tamoxifeno",
       "brands": [
-        "TAMOFEN"
+        "TAMOFEN",
+        "Tecnotax",
+        "Taxofen",
+        "Citrato De Tamoxifeno",
+        "Tamoxifeno",
+        "Tamoxin",
+        "Tacfen",
+        "Festone",
+        "Tamoplex",
+        "Tamoxyta",
+        "Nolvadex",
+        "Taxarim",
+        "Tamox",
+        "Tamooex",
+        "Bilem"
       ],
       "category": "Oncológico"
     },
@@ -15805,7 +17737,8 @@
     {
       "genericName": "Catuaba",
       "brands": [
-        "CATUABA NATURAL IMA"
+        "CATUABA NATURAL IMA",
+        "Juvaliun"
       ],
       "category": "Fitoterápico"
     },
@@ -15834,7 +17767,14 @@
     {
       "genericName": "Fluoreto de sódio",
       "brands": [
-        "NATIVIT FLÚOR"
+        "NATIVIT FLÚOR",
+        "Furp - Fluoreto De Sódio (18f)",
+        "Fluor Gel Topex",
+        "Hc-Esquelerad",
+        "Laqfa - Flureto De Sodio",
+        "Fluoreto De Sodio",
+        "Radionaf",
+        "Flugel"
       ],
       "category": "Suplemento"
     },
@@ -15848,7 +17788,9 @@
     {
       "genericName": "Pamoato de Pirantel",
       "brands": [
-        "Pyverm"
+        "Pyverm",
+        "Ascarical",
+        "Vermiscar"
       ],
       "category": "Antiparasitário"
     },
@@ -15867,5 +17809,5 @@
       "category": "Antirretroviral"
     }
   ],
-  "updatedAt": "2026-07-06"
+  "updatedAt": "2026-11-30"
 }
